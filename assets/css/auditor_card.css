@@ -1,0 +1,231 @@
+:root {
+      --Red: #b13125;
+      --Blue: #1260a0;
+    }
+
+    /* front start */
+
+    .card_back {
+      width: 509px;
+      max-height: 286px;
+      display: flex;
+      background: #ffffff;
+      box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    }
+
+    .card_back .card_content {
+      width: 93%;
+    }
+
+    .card_back .card_content .header {
+      margin-top: 10px;
+    }
+
+    .card_back .card_content .header .image_set {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin: 20px 0;
+    }
+
+    .card_back .card_content .header .image_set span img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .card_back .card_content .header .image_set span {
+      width: 140px;
+      display: block;
+      height: 80px;
+    }
+
+    .card_back .a_side {
+      background: var(--Blue);
+      color: #ffffff;
+      width: 7%;
+      position: relative;
+      /* display: flex; */
+      justify-content: center;
+    }
+
+    .card_back .card_content .header h1 {
+      font-size: 10px;
+      text-align: center;
+    }
+
+    .card_back .card_content .card_body {
+      display: flex;
+      border: 1px solid #000000;
+      border-left: 0;
+      border-right: 0;
+    }
+
+    .card_back .card_content .card_body .contact_area.bold {
+      border-right: 1px solid #000000;
+      width: 60%;
+      font-weight: 800;
+    }
+
+    .card_back .card_content .card_body .contact_area {
+      width: 40%;
+      padding: 0 0 30px 20px;
+    }
+
+    .card_back .card_content .card_body .contact_area p.address_head {
+      margin: 10px 0 10px;
+    }
+
+    .card_back .card_content .card_body .contact_area .address {
+      margin: 0;
+    }
+
+    .card_back .card_content .card_body .contact_area .address a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    .card_back .card_content .card_body .contact_area p {
+      font-size: 11px;
+    }
+
+    .card_back .card_content .card_body .contact_area p {
+      font-weight: 600;
+    }
+
+    .card_back .card_content .card_body .contact_area.bold p {
+      font-weight: 800;
+    }
+
+    .card_back .card_content .footer {
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* background: #f1f1f1; */
+    }
+
+    .card_back .card_content .footer p {
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .card_back .card_content .footer p a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    .card_back .a_side p {
+      transform: translate(-50%, -50%) rotate(-90deg);
+      position: absolute;
+      top: 42%;
+      left: 50%;
+      width: 199px;
+      font-size: 21px;
+      white-space: nowrap;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    span.tick {
+      width: 55px;
+      height: 21px;
+      position: absolute;
+      background: url(./images/IOPSA_Curved.png);
+      background-position: center bottom;
+      background-size: 53px;
+      background-repeat: no-repeat;
+      bottom: 30px;
+      transform: rotate(-90deg) translateX(-22%);
+      left: -27%;
+    }
+
+    /* front end */
+
+    .card_front .id_details .profile .user_profile {
+      width: 110px;
+      padding: 15px;
+      box-shadow: inset var(--Blue) 0 0 0 5px, inset #ffffff 0 0 0 8px,
+        inset var(--Red) 0 0 0 13px;
+    }
+
+    .card_front {
+      width: 509px;
+      max-height: 286px;
+      overflow: hidden;
+      background: #ffffff;
+      box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    }
+
+    .card_front .id_details {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 15px 0 25px;
+    }
+
+    .card_front .id_details .details img {
+      width: 210px;
+      height: 100px;
+      margin-left: -6px;
+    }
+
+    .card_front .id_details .details p {
+      margin: 0;
+      font-weight: 700;
+      margin-top: 10px;
+      font-size: 15px;
+    }
+
+    .card_front .id_details .details p span {
+      margin-left: 20px;
+      color: red;
+    }
+
+    .card_front .id_details .profile .username {
+      font-size: 15px;
+      text-align: center;
+      margin: 5px 0 0;
+      font-weight: 700;
+    }
+
+    .card_front .desc {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 15px 0 25px;
+    }
+
+    .card_front .desc img {
+      width: 80px;
+    }
+
+    .card_front .desc p {
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .card_front .footer {
+      display: flex;
+      padding: 0px 35px;
+      background: var(--Blue);
+      align-items: center;
+      gap: 20px;
+    }
+
+    .card_front .footer img {
+      width: 50px;
+      background: #ffffff;
+      padding-bottom: 5px;
+    }
+
+    .card_front .footer p {
+      color: #bfd7f7;
+      font-weight: 800;
+      font-size: 30px;
+      margin: 0;
+      background: url(./images/IOPSA_Curved.png);
+      background-size: 130px;
+      background-repeat: no-repeat;
+      background-position: top right;
+      padding: 4px 35px 0 0;
+    }

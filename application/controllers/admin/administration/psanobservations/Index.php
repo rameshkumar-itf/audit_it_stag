@@ -1,0 +1,103 @@
+<?php
+
+defined('BASEPATH') OR exit('No direct script access allowed');
+
+class Index extends CC_Controller 
+{
+	public function __construct()
+	{
+		parent::__construct();
+		$this->load->model('Psanobservation_Model');
+		$this->load->model('Installationtype_Model');
+		$this->load->model('Subtype_Model');
+		$this->load->model('Psanlisting_Model');
+
+		$this->checkUserPermission('56', '1');
+	}
+
+	public function index($id = '')
+	{ 
+		if ($id != '') {		
+			$this->checkUserPermission('56', '2', '1');
+
+			$result = $this->Psanobservation_Model->getList('row', ['id' => $id, 'status' => ['0', '1']]);
+
+			if ($result) {
+				$pagedata['result'] = $result;
+			} else {
+				set_flash_message('error', 'No Record Found.');
+				redirect('admin/administration/psanobservations/index'); 
+			}
+		}
+
+		if ($this->input->post()) {
+			$this->checkUserPermission('56', '2', '1');
+
+			$requestData = $this->input->post();
+			$id          = isset($requestData['id']) ? $requestData['id'] : '';			
+
+			if (isset($requestData['submit']) && $requestData['submit'] == 'submit') {
+				$data = $this->Psanobservation_Model->action($requestData);
+				if ($data) $message = 'PSAN Observation ' . (($id == '') ? 'created' : 'updated') . ' successfully.';
+			} else {
+				$data    = $this->Psanobservation_Model->changestatus($requestData);
+				$message = 'PSAN Observation deleted successfully.';
+			}
+
+			if (isset($data) && $data) set_flash_message('success', $message);
+			else set_flash_message('error', 'Try Later.');
+
+			redirect('admin/administration/psanobservations/index'); 
+		}
+
+		$pagedata['notification']         = $this->getNotification();
+		$pagedata['installationtypelist'] = $this->getInstallationTypeList('2'); 
+		$pagedata['checkpermission']      = $this->checkUserPermission('56', '2');
+
+		$data['plugins'] = ['datatables', 'datatablesresponsive', 'sweetalert', 'validation'];
+		$data['content'] = $this->load->view('admin/administration/psanobservations/index', (isset($pagedata) ? $pagedata : ''), true);
+		$this->layout2($data);
+	}
+
+	public function DTPsanObservation()
+	{
+		$post        = $this->input->post();		
+		$totalcount  = $this->Psanobservation_Model->getList('count', ['status' => ['0', '1']] + $post);
+		$results     = $this->Psanobservation_Model->getList('all', ['status' => ['0', '1']] + $post);
+
+		$checkpermission = $this->checkUserPermission('56', '2');
+		$totalrecord     = [];
+
+		if (count($results) > 0) {
+			foreach ($results as $result) {
+				if ($checkpermission) {
+					$action = '<div class="table-action">
+									<a href="' . base_url() . 'admin/administration/psanobservations/index/index/' . $result['id'] . '" data-toggle="tooltip" data-placement="top" title="Edit"><i class="fa fa-pencil-alt"></i></a>
+									<a href="javascript:void(0);" data-id="' . $result['id'] . '" class="delete" data-toggle="tooltip" data-placement="top" title="Delete"><i class="fa fa-trash"></i></a>
+								</div>';
+				} else {
+					$action = '';
+				}
+
+				$totalrecord[] = [
+					'id'              => $result['id'],
+					'installation_id' => $result['insname'],
+					'subtype_id'      => $result['name'],
+					'findings'        => $result['findings'],
+					'psc_risk_score'  => $result['psc_risk_score'],
+					'status'          => $this->config->item('statusicon')[$result['status']],
+					'action'          => $action
+				];
+			}
+		}
+
+		$json = array(
+			"draw"            => intval($post['draw']),   
+			"recordsTotal"    => intval($totalcount),  
+			"recordsFiltered" => intval($totalcount),
+			"data"            => $totalrecord
+		);
+
+		echo json_encode($json);
+	}
+}

@@ -1,0 +1,3530 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--Background, linear-gradient(180deg, rgba(255, 207, 164, 0.08) 0%, rgba(179, 229, 255, 0.63) 99.99%, #DAE9FF 100%)) fixed;
+  background-size: cover;
+}
+
+.container-fluid {
+  padding: 0;
+}
+
+.audit-it {
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+}
+.audit-it .sidebar {
+  width: 300px;
+}
+.audit-it .content {
+  width: calc(100% - 300px);
+  margin: 0 65px;
+}
+.audit-it nav.sidebar {
+  border-radius: 23px;
+  padding: 23px;
+  background: #806A50;
+}
+
+nav.sidebar .user-details {
+  color: #fff;
+  width: 65%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+nav.sidebar .user-details span {
+  display: inline-block;
+  width: 48%;
+}
+nav.sidebar .user-details p {
+  display: inline-block;
+  width: 48%;
+  margin: 0;
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+nav.sidebar ul.list-unstyled li a {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-decoration: none;
+  width: 100%;
+  display: block;
+  margin: 10px 0;
+  padding: 15px 20px;
+  outline: none;
+}
+nav.sidebar ul.list-unstyled li a svg {
+  margin-right: 15px;
+}
+nav.sidebar ul.list-unstyled li:hover {
+  background: #fff;
+  color: #000;
+  border-radius: 3px;
+}
+nav.sidebar ul.list-unstyled li:hover a {
+  color: #806A50;
+}
+nav.sidebar ul.list-unstyled li:hover svg circle {
+  fill: #806A50;
+}
+nav.sidebar h5.name {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+nav.sidebar p.role {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 0;
+}
+nav.sidebar .user-details span {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+nav.sidebar .sidebar-header {
+  margin-bottom: 30px;
+}
+.audit-it nav.sidebar button.sidebar-btn {
+  width: 80%;
+  border-radius: 3px;
+  background: #FFF;
+  height: 42px;
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin: 8px 0;
+  border: none;
+}
+.audit-it nav.sidebar .sidebar-icons {
+  display: flex;
+  justify-content: space-around;
+}
+.coc h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-style: normal;
+  line-height: normal;
+  font-size: 24px;
+  font-weight: 700;
+}
+.coc h1.heading span {
+  font-weight: 500;
+  border-radius: 50%;
+  padding: 0px 10px;
+  border: 2px solid #00ADED;
+  font-size: 16px;
+  vertical-align: middle;
+  margin-left: 5px;
+}
+.coc .card {
+  padding: 15px;
+  border-radius: 15px;
+  border: none;
+}
+.coc .card .purchase-btns {
+  padding: 32px 0;
+  border-bottom: 1px solid #A9A9A9;
+  width: 100%;
+  margin: 0 auto;
+}
+.coc .card .purchase-btns button {
+  width: 75%;
+  margin: 0 auto;
+  height: 36px;
+}
+.coc .card .purchase-btns .electronic {
+  border-radius: 9px;
+  border: 1px solid #806A50;
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.coc .card .purchase-btns .paper {
+  border-radius: 9px;
+  background: #806A50;
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  border: transparent;
+}
+.coc .card .delivery {
+  padding: 25px 10px;
+  border-bottom: 1px solid #A9A9A9;
+}
+.coc .card .delivery label.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.coc .card .delivery select {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  padding: 0px 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  height: 30px;
+  width: 100%;
+  outline: none;
+}
+.coc .card .delivery select::-moz-placeholder {
+  color: #A9A9A9;
+}
+.coc .card .delivery select::placeholder {
+  color: #A9A9A9;
+}
+.coc .card .count button.counters {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  background-color: #806A50;
+  color: #fff;
+  border: transparent;
+  border-radius: 7px;
+  font-size: 12px;
+}
+.coc .card .count .countervalue {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 0;
+}
+.coc .card .calculation {
+  padding: 5px;
+  border-bottom: 1px solid #A9A9A9;
+}
+.coc .card .calculation span.taxes {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.coc .card .calculation span.price {
+  color: #000;
+  text-align: right;
+  font-family: Poppins;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.coc .card .calculation span.total, .coc .card .calculation span.total-price {
+  color: #000;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.coc .card .disclaimer h3.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.coc .card .disclaimer .declare {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.coc .card .disclaimer .declare input {
+  height: 20px;
+  width: 20px;
+  border: 1px solid #A9A9A9;
+  background: #FFF;
+  margin: 0px 5px;
+  background-color: white;
+  border-radius: 4px !important;
+  vertical-align: middle;
+  -webkit-appearance: none;
+  outline: none;
+  cursor: pointer;
+}
+.coc .card .disclaimer .declare input:checked {
+  background: #00ADED;
+}
+.coc .card .disclaimer .declare label {
+  color: #000;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.coc .card .disclaimer .conditions {
+  color: #000;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.coc .card .disclaimer .conditions ul {
+  padding-left: 15px;
+}
+.coc .card .disclaimer .purchase button.purchase {
+  border-radius: 9px;
+  background: #A9A9A9;
+  border: transparent;
+  color: #FFF;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  width: 94px;
+  height: 36px;
+}
+.coc .card .coc-statement {
+  padding: 32px 0;
+}
+.coc .card .coc-statement .counts-list {
+  width: 70%;
+  margin: 0 auto;
+}
+.coc .card .coc-statement .counts-list span.statement-counts {
+  border-radius: 9px;
+  background: #806A50;
+  display: block;
+  height: 36px;
+  margin-bottom: 2px;
+  color: #FFF;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  padding: 7px 0;
+}
+.coc .card .coc-statement .counts-list p {
+  color: #000;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin: 0;
+}
+.coc .card .search {
+  padding: 25px;
+}
+.coc .card .search input {
+  border-radius: 7px;
+  height: 30px;
+  border: 1px solid #A9A9A9;
+  color: #A9A9A9;
+  padding: 5px 20px;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  outline: none;
+  font-weight: 600;
+  line-height: normal;
+}
+.coc .card .search input::-moz-placeholder {
+  color: #A9A9A9;
+}
+.coc .card .search input::placeholder {
+  color: #A9A9A9;
+}
+.coc .card .datas {
+  width: 95%;
+  margin: 0 auto;
+  padding: 0px 10px;
+}
+.coc .card .datas table thead tr th {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+}
+.coc .card .datas table tbody tr td {
+  border-bottom: 2px solid #00ADED;
+  padding: 25px 0;
+}
+.coc .card .datas table tbody tr .coc-no {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.coc .card .datas table tbody tr .status {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.coc .card .datas table tbody tr .status span {
+  font-size: 12px;
+  font-weight: 500;
+  display: block;
+}
+.coc .card .datas table tbody tr .type {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.coc .card .datas table tbody tr .Adress {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 12.8px;
+}
+.coc .card .datas table tbody tr .date {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.coc .card .datas table tbody tr .action {
+  color: #00ADED;
+}
+.coc .card .datas .table-pagination p {
+  color: #000;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.coc .card .datas .table-pagination .next-prev {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  align-items: center;
+}
+.coc .card .datas .table-pagination .next-prev span i {
+  color: #806A50;
+  cursor: pointer;
+}
+.coc .card .datas .table-pagination .next-prev span button {
+  height: 25px;
+  width: 25px;
+  background-color: #806A50;
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border-radius: 7px;
+  border: transparent;
+}
+.logpaper-coc h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .card {
+  padding: 20px 30px;
+  border-radius: 15px;
+  border: none;
+}
+.logpaper-coc .log-coc .card h2.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .status p.plumber {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 0;
+}
+.logpaper-coc .log-coc .status span.code {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-right: 10px;
+}
+.logpaper-coc .log-coc .status .checkbox {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  background: #EDEDED;
+  padding: 10px 0;
+  margin-bottom: 18px;
+}
+.logpaper-coc .log-coc .status .checkbox input {
+  border: 1px solid #A9A9A9;
+  background: #FFF;
+  width: 15px !important;
+  height: 13px !important;
+  margin: 0px 5px;
+  background-color: white;
+  border-radius: 4px !important;
+  vertical-align: middle;
+  -webkit-appearance: none;
+  outline: none;
+  cursor: pointer;
+}
+.logpaper-coc .log-coc .status .checkbox input:checked {
+  background-color: #00ADED;
+}
+.logpaper-coc .log-coc .status .checkbox label {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .status .checkbox span.codeno {
+  margin: 0px 10px;
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-right: 20px;
+}
+.logpaper-coc .log-coc .status .compliance p {
+  margin: 0;
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .status .compliance span {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  width: 80%;
+  display: block;
+}
+.logpaper-coc .log-coc .status .compliance textarea {
+  width: 100%;
+  resize: none;
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  background: #FFF;
+  height: 72px;
+  margin-top: 10px;
+  outline: none;
+  font-size: 12px;
+  padding: 10px;
+}
+.logpaper-coc .log-coc .status .non-compliance p {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+.logpaper-coc .log-coc .status .non-compliance textarea {
+  width: 100%;
+  resize: none;
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  background: #FFF;
+  height: 72px;
+  margin-top: 10px;
+}
+.logpaper-coc .log-coc .status .non-compliance select {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  border-radius: 7px;
+  outline: none;
+  padding: 5px 10px !important;
+  border: 1px solid #A9A9A9;
+  line-height: normal;
+  height: 30px;
+  width: 100%;
+}
+.logpaper-coc .log-coc .status .non-compliance button.add {
+  border-radius: 9px;
+  background: #806A50;
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  width: 100%;
+  border: transparent;
+  line-height: normal;
+  height: 30px;
+}
+.logpaper-coc .log-coc .status .coc-upload {
+  padding: 15px 0;
+}
+.logpaper-coc .log-coc .status .coc-upload label {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .status .coc-upload .upload {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5px;
+  position: relative;
+  flex-direction: column;
+}
+.logpaper-coc .log-coc .status .coc-upload .upload .dropzone {
+  position: absolute;
+  outline: none !important;
+  height: 120px;
+  cursor: pointer;
+  opacity: 0;
+}
+.logpaper-coc .log-coc .status .coc-upload .upload span.circle {
+  width: 24px;
+  height: 24px;
+  background: #A9A9A9;
+  border-radius: 50%;
+  margin-bottom: 13px;
+}
+.logpaper-coc .log-coc .status .coc-upload .upload p {
+  color: #000;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+.logpaper-coc .log-coc .status .coc-upload .upload p label {
+  color: #1400FF;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+}
+.logpaper-coc .log-coc .status .coc-upload .upload span {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .type h2.heading {
+  margin-bottom: 5px;
+}
+.logpaper-coc .log-coc .type .form-section form label {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  margin-bottom: 5px;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .type .form-section form input {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: 1px solid #A9A9A9;
+  padding: 5px 10px !important;
+  border-radius: 7px;
+  height: 30px;
+}
+.logpaper-coc .log-coc .type .form-section form input::-moz-placeholder {
+  color: #00ADED !important;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .type .form-section form input::placeholder {
+  color: #00ADED !important;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .type .form-section form input:focus {
+  outline: 0;
+  box-shadow: none;
+}
+.logpaper-coc .log-coc .type .form-section form select {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: 1px solid #A9A9A9;
+  padding: 5px 10px !important;
+  border-radius: 7px;
+  height: 30px;
+  outline: none;
+  width: 100%;
+}
+.logpaper-coc .log-coc .type .form-section .details h3 {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+.logpaper-coc .log-coc .type .form-section .details p {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+.logpaper-coc .log-coc .type .form-section .details textarea {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  background: #FFF;
+  height: 120px;
+  width: 100%;
+  resize: none;
+  padding: 10px;
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .type .form-section .details textarea::-moz-placeholder {
+  color: #00ADED !important;
+}
+.logpaper-coc .log-coc .type .form-section .details textarea::placeholder {
+  color: #00ADED !important;
+}
+.logpaper-coc .log-coc .type .form-section .install-upload lable {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .type .form-section .install-upload .upload {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5px;
+  position: relative;
+  flex-direction: column;
+  position: relative;
+}
+.logpaper-coc .log-coc .type .form-section .install-upload .upload .dropzone {
+  position: absolute;
+  outline: none !important;
+  height: 82px;
+  cursor: pointer;
+  opacity: 0;
+  width: 100%;
+}
+.logpaper-coc .log-coc .type .form-section .install-upload .upload span.circle {
+  width: 24px;
+  height: 24px;
+  background: #A9A9A9;
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
+.logpaper-coc .log-coc .type .form-section .install-upload .upload p {
+  color: #000;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+.logpaper-coc .log-coc .type .form-section .install-upload .upload p label {
+  color: #1400FF;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+}
+.logpaper-coc .log-coc .type .form-section .install-upload .upload span {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .type .form-section .install-upload span.dummy {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  background: #D9D9D9;
+}
+.logpaper-coc .log-coc .type .form-section .declaration {
+  margin-top: 90px;
+}
+.logpaper-coc .log-coc .type .form-section .declaration h4 {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+.logpaper-coc .log-coc .type .form-section .declaration p {
+  color: #000;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.logpaper-coc .log-coc .type .form-section .declaration .checkbox {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  padding: 10px 10px;
+  gap: 10px;
+  width: 100%;
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.logpaper-coc .log-coc .type .form-section .declaration .checkbox input {
+  border: 1px solid #A9A9A9;
+  background: #FFF;
+  width: 15px !important;
+  height: 13px !important;
+  margin: 0px 5px;
+  background-color: white;
+  border-radius: 4px !important;
+  vertical-align: middle;
+  -webkit-appearance: none;
+  outline: none;
+  cursor: pointer;
+}
+.logpaper-coc .log-coc .type .form-section .declaration .checkbox input:checked {
+  background-color: #00ADED;
+}
+.logpaper-coc .log-coc .type .form-section .declaration .checkbox label {
+  width: 95%;
+}
+.logpaper-coc .log-coc .type .form-section .form-submission {
+  padding: 15px 0;
+}
+.logpaper-coc .log-coc .type .form-section .form-submission .cancel button.cancel {
+  border-radius: 9px;
+  border: 1px solid #806A50;
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  height: 30px;
+  line-height: normal;
+  padding: 0px 20px;
+}
+.logpaper-coc .log-coc .type .form-section .form-submission .save-log button.save {
+  margin-right: 20px;
+}
+.logpaper-coc .log-coc .type .form-section .form-submission .save-log button {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  border-radius: 9px;
+  background: #806A50;
+  height: 30px;
+  border: transparent;
+  padding: 0 20px;
+}
+.myaccount h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.myaccount .account-table .card {
+  padding: 35px;
+  border-radius: 15px;
+  background: #FFF;
+}
+.myaccount .account-table .card .search input {
+  border-radius: 7px;
+  height: 30px;
+  border: 1px solid #A9A9A9;
+  color: #A9A9A9;
+  padding: 5px 20px;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  outline: none;
+  font-weight: 600;
+  line-height: normal;
+}
+.myaccount .account-table .card table thead tr th {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+  width: 13% !important;
+  padding: 10px 0px;
+}
+.myaccount .account-table .card table thead tr th:first-child {
+  width: 20% !important;
+}
+.myaccount .account-table .card table tbody tr td {
+  border-bottom: 2px solid #00ADED;
+  padding: 15px 0;
+  width: 13%;
+}
+.myaccount .account-table .card table tbody tr .description {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  width: 20%;
+}
+.myaccount .account-table .card table tbody tr .indate, .myaccount .account-table .card table tbody tr .paydate, .myaccount .account-table .card table tbody tr .order-status {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.myaccount .account-table .card table tbody tr .value, .myaccount .account-table .card table tbody tr .invoice {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.myaccount .account-table .card table tbody tr .status {
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.myaccount .account-table .card table tbody tr .status span.paid {
+  color: #D2E288;
+}
+.myaccount .account-table .card table tbody tr .status span.unpaid {
+  color: #F44F4F;
+}
+.myaccount .account-table .card table tbody tr .action {
+  color: #00ADED;
+  text-align: center;
+}
+.myaccount .account-table .card table tbody tr .action button.pay {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  border-radius: 9px;
+  background: #F44F4F;
+  height: 27px;
+  padding: 0px 10px;
+  border: none;
+}
+.myaccount .account-table .card .table-pagination {
+  width: 100%;
+  margin: 0 auto;
+}
+.myaccount .account-table .card .table-pagination p {
+  color: #000;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 0;
+}
+.myaccount .account-table .card .table-pagination .next-prev {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  align-items: center;
+}
+.myaccount .account-table .card .table-pagination .next-prev span i {
+  color: #806A50;
+  cursor: pointer;
+}
+.myaccount .account-table .card .table-pagination .next-prev span button {
+  height: 25px;
+  width: 25px;
+  background-color: #806A50;
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border-radius: 7px;
+  border: transparent;
+}
+.audit-statement h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.audit-statement .status-table .card {
+  padding: 15px 30px;
+  border-radius: 15px;
+  background: #FFF;
+  border: none;
+}
+.audit-statement .status-table .card .progress-status {
+  margin: 30px 0px;
+}
+.audit-statement .status-table .card .progress-status .status-count {
+  display: flex;
+  gap: 15px;
+}
+.audit-statement .status-table .card .progress-status .status-count button.list {
+  padding: 0 15px;
+  height: 54px;
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  border-radius: 9px;
+  border: 1px solid #806A50;
+}
+.audit-statement .status-table .card .progress-status .status-count button.list span {
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  display: block;
+  line-height: normal;
+}
+.audit-statement .status-table .card .progress-status .status-count button.list.active {
+  background: #806A50;
+  color: #FFF !important;
+}
+.audit-statement .status-table .card .progress-status .status-count button.list.active span {
+  color: #fff;
+}
+.audit-statement .status-table .card .progress-status .info {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+}
+.audit-statement .status-table .card .progress-status .info span {
+  font-weight: 500;
+  border-radius: 50%;
+  padding: 0px 10px;
+  border: 2px solid #00ADED;
+  font-size: 16px;
+  vertical-align: middle;
+  margin-left: 5px;
+  color: #00ADED;
+}
+.audit-statement .status-table .card .progress-status .failed-ratio {
+  float: right;
+}
+.audit-statement .status-table .card .progress-status .failed-ratio .circle-big {
+  position: relative;
+  width: 95px;
+}
+.audit-statement .status-table .card .progress-status .failed-ratio .circle-big .text {
+  position: absolute;
+  text-align: center;
+  left: 0;
+  right: 0;
+  top: 25px;
+}
+.audit-statement .status-table .card .progress-status .failed-ratio .circle-big .text span.rank {
+  color: #000;
+  font-family: Poppins;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  display: block;
+}
+.audit-statement .status-table .card .progress-status .failed-ratio .circle-big .text span.performance {
+  color: #000;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  width: 70%;
+  display: block;
+  margin: 0 auto;
+}
+.audit-statement .status-table .card .progress-status .failed-ratio .circle-big svg.success {
+  position: absolute;
+  right: 0;
+}
+.audit-statement .status-table .card .search input {
+  border-radius: 7px;
+  height: 30px;
+  border: 1px solid #A9A9A9;
+  color: #A9A9A9;
+  padding: 5px 20px;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  outline: none;
+  font-weight: 600;
+  line-height: normal;
+}
+.audit-statement .status-table .card .datas table thead tr th {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+  width: 13% !important;
+  padding: 10px 0px;
+}
+.audit-statement .status-table .card .datas table thead tr th:first-child {
+  width: 12% !important;
+}
+.audit-statement .status-table .card .datas table tbody tr td {
+  border-bottom: 2px solid #00ADED;
+  padding: 15px 0;
+  width: 13%;
+}
+.audit-statement .status-table .card .datas table tbody tr .coc-no {
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  width: 12%;
+}
+.audit-statement .status-table .card .datas table tbody tr .coc-no span.incomplete {
+  color: #F44F4F;
+}
+.audit-statement .status-table .card .datas table tbody tr .coc-no span.upcoming {
+  color: #F4D04F;
+}
+.audit-statement .status-table .card .datas table tbody tr .coc-no span.completed {
+  color: #D2E288;
+}
+.audit-statement .status-table .card .datas table tbody tr .status {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.audit-statement .status-table .card .datas table tbody tr .status span {
+  display: block;
+  font-size: 12px;
+}
+.audit-statement .status-table .card .datas table tbody tr .customer {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.audit-statement .status-table .card .datas table tbody tr .Adress {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+}
+.audit-statement .status-table .card .datas table tbody tr .refix {
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.audit-statement .status-table .card .datas table tbody tr .refix span.incomplete {
+  color: #F44F4F;
+}
+.audit-statement .status-table .card .datas table tbody tr .refix span.upcoming {
+  color: #F4D04F;
+}
+.audit-statement .status-table .card .datas table tbody tr .refix span.completed {
+  color: #D2E288;
+}
+.audit-statement .status-table .card .datas table tbody tr .refix-complete {
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.audit-statement .status-table .card .datas table tbody tr .refix-complete span.incomplete {
+  color: #F44F4F;
+}
+.audit-statement .status-table .card .datas table tbody tr .refix-complete span.upcoming {
+  color: #F4D04F;
+}
+.audit-statement .status-table .card .datas table tbody tr .refix-complete span.completed {
+  color: #D2E288;
+}
+.audit-statement .status-table .card .datas table tbody tr .date-allocated {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.audit-statement .status-table .card .datas table tbody tr .auditor {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.audit-statement .status-table .card .datas table tbody tr .action {
+  color: #00ADED;
+  text-align: center;
+}
+.audit-statement .status-table .card .datas .table-pagination {
+  width: 100%;
+  margin: 0 auto;
+}
+.audit-statement .status-table .card .datas .table-pagination p {
+  color: #000;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 0;
+}
+.audit-statement .status-table .card .datas .table-pagination .next-prev {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  align-items: center;
+}
+.audit-statement .status-table .card .datas .table-pagination .next-prev span i {
+  color: #806A50;
+  cursor: pointer;
+}
+.audit-statement .status-table .card .datas .table-pagination .next-prev span button {
+  height: 25px;
+  width: 25px;
+  background-color: #806A50;
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border-radius: 7px;
+  border: transparent;
+}
+
+.audit-report h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.audit-report .card {
+  padding: 20px 30px;
+  border-radius: 15px;
+  background: #FFF;
+}
+.audit-report .card h4.heading {
+  color: #000;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.audit-report .card .coc-details form label {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  margin-bottom: 5px;
+  line-height: normal;
+}
+.audit-report .card .coc-details form span {
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  display: block;
+}
+.audit-report .card .coc-details form span.incomplete {
+  color: #F4D04F;
+}
+.audit-report .card .coc-details form span.upcoming {
+  color: #F4D04F;
+}
+.audit-report .card .coc-details form span.completed {
+  color: #D2E288;
+}
+.audit-report .card .coc-details form input {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: 1px solid #A9A9A9;
+  padding: 5px 10px !important;
+  background-color: #D9D9D9;
+  border-radius: 7px;
+  height: 30px;
+}
+.audit-report .card .coc-details form input::-moz-placeholder {
+  color: #00ADED !important;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.audit-report .card .coc-details form input::placeholder {
+  color: #00ADED !important;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.audit-report .card .coc-details form input:focus {
+  outline: 0;
+  box-shadow: none;
+}
+.audit-report .card .coc-details form select {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  padding: 0px 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  background-color: #D9D9D9;
+  height: 30px;
+  width: 100%;
+  outline: none;
+  color: #00ADED !important;
+}
+.audit-report .card .coc-details form select::-moz-placeholder {
+  color: #00ADED !important;
+}
+.audit-report .card .coc-details form select::placeholder {
+  color: #00ADED !important;
+}
+.audit-report .card .coc-details form .sts-yesorno button {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  height: 30px;
+  width: 39%;
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+}
+.audit-report .card .coc-details form .sts-yesorno button.active {
+  background: #A9A9A9;
+}
+.audit-report .card .datas table thead tr th {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  width: 15% !important;
+  border-bottom: none;
+}
+.audit-report .card .datas table tbody tr td {
+  vertical-align: middle;
+  border-bottom: 1px solid #00ADED;
+}
+.audit-report .card .datas table tbody .review {
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.audit-report .card .datas table tbody .review span.incomplete {
+  color: #F44F4F;
+}
+.audit-report .card .datas table tbody .review span.upcoming {
+  color: #F4D04F;
+}
+.audit-report .card .datas table tbody .review span.completed {
+  color: #D2E288;
+}
+.audit-report .card .datas table tbody .statement, .audit-report .card .datas table tbody .comments {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.audit-report .card .datas table tbody .reference, .audit-report .card .datas table tbody .performance {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.audit-report .card .datas table tbody .status {
+  color: #F44F4F;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.audit-report .card .datas table tbody .status span.incomplete {
+  color: #F44F4F;
+}
+.audit-report .card .datas table tbody .status span.upcoming {
+  color: #F4D04F;
+}
+.audit-report .card .datas table tbody .status span.completed {
+  color: #D2E288;
+}
+.audit-report .card .datas table tbody .comments {
+  width: 45%;
+}
+.audit-report .card .datas table tbody .images .image-center {
+  width: 30px;
+  margin: 0 auto;
+}
+.audit-report .card .datas table tbody .images span.image {
+  width: 30px;
+  height: 30px;
+  display: block;
+  background: #A9A9A9;
+  border-radius: 50%;
+}
+.audit-report .card .notice span {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.audit-report .card .notice p {
+  color: #000;
+  margin-top: 10px;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+}
+.audit-report .card a.newpage {
+  color: #1400FF;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-decoration-line: underline;
+}
+.audit-report .chat .card {
+  padding: 20px 20px;
+}
+.audit-report .chat .card .chat-container {
+  padding: 10px 10px;
+  padding-right: 5px;
+  padding-top: 10px;
+  margin-top: 10px;
+}
+.audit-report .chat .card .chat-container::-webkit-scrollbar {
+  width: 3px;
+  border-radius: 10px;
+}
+.audit-report .chat .card .chat-container::-webkit-scrollbar-track {
+  background: #EDEDED;
+}
+.audit-report .chat .card .chat-container::-webkit-scrollbar-thumb {
+  background: #A9A9A9;
+  border-radius: 10px;
+}
+.audit-report .chat .card .chat-container::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+.audit-report .chat .card .chat-container p {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 6px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 0px;
+  text-decoration-line: underline;
+  margin-bottom: 5px;
+}
+.audit-report .chat .card .chat-container .left {
+  margin: 20px 0;
+}
+.audit-report .chat .card .chat-container .left span.name {
+  display: block;
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 6px;
+  font-style: normal;
+  font-weight: 500;
+}
+.audit-report .chat .card .chat-container span.message {
+  border-radius: 10px;
+  background: #EDEDED;
+  color: #000;
+  font-family: Poppins;
+  font-size: 6px;
+  font-style: normal;
+  font-weight: 500;
+  width: -moz-max-content;
+  width: max-content;
+  display: inline-block;
+  height: 20px;
+  padding: 5px 10px;
+}
+.audit-report .chat .card .chat-container sub {
+  color: #A9A9A9;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 6px;
+  font-style: normal;
+  font-weight: 500;
+  margin-left: 5px;
+}
+.audit-report .chat .card .chat-container .right {
+  text-align: right;
+  margin: 20px 0;
+}
+.audit-report .chat .card .chat-container span.name {
+  display: block;
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 6px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 0px;
+}
+.audit-report .chat .card .chat-container .right sub {
+  margin-right: 5px !important;
+  margin-left: 0;
+}
+.audit-report .chat .card .chat-container .right span.message {
+  padding-left: 40px;
+}
+.audit-report .chat .card .chat-container .left span.message {
+  padding-right: 40px;
+}
+.audit-report .chat .card .chatinput {
+  margin: 7px 0;
+}
+.audit-report .chat .card .chatinput .chat-area {
+  position: relative;
+}
+.audit-report .chat .card .chatinput .chat-area input {
+  border-radius: 10px;
+  background: #EDEDED;
+  width: 100%;
+  outline: none;
+  height: 25px;
+  border: none;
+  padding: 10px 10px;
+  color: #727272;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+}
+.audit-report .chat .card .chatinput .chat-area button.send {
+  font-size: 9px;
+  padding: 2px 6px;
+  height: 17px;
+  border: none;
+  color: #fff;
+  background-color: #10B2EE;
+  border-radius: 50%;
+  width: 17px;
+  position: absolute;
+  right: 5px;
+  top: 6px;
+}
+.performance h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-style: normal;
+  line-height: normal;
+  font-size: 24px;
+  font-weight: 700;
+}
+.performance h1.heading span {
+  font-weight: 500;
+  border-radius: 50%;
+  padding: 0px 10px;
+  border: 2px solid #00ADED;
+  font-size: 16px;
+  vertical-align: middle;
+  margin-left: 5px;
+}
+.performance .status {
+  background-color: #806A50;
+  border-radius: 18px;
+  display: flex;
+}
+.performance .status .standing {
+  width: 45%;
+  background: #fff;
+  border-radius: 18px;
+  padding: 15px;
+}
+.performance .status .standing .circle-big {
+  position: relative;
+  width: 134px;
+  height: 134px;
+  margin: 0 auto;
+}
+.performance .status .standing .circle-big .text {
+  position: absolute;
+  width: 100%;
+  top: 25px;
+  text-align: center;
+}
+.performance .status .standing .circle-big .text .small {
+  color: #000;
+  font-family: Poppins;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.performance .status .standing .circle-big .text span {
+  display: block;
+}
+.performance .status .standing .circle-big .text span.rank {
+  color: #000;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.performance .status .standing .circle-big .text span.performance {
+  color: #000;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  width: 100px;
+  margin: 0 auto;
+}
+.performance .status .standing .circle-big .text span.cpd {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.performance .status .sts-performace h4 {
+  color: #000;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.performance .status .sts-performace p {
+  color: #fff;
+}
+.performance .status .sts-performace p.heading {
+  color: #A9A9A9 !important;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 10px;
+}
+.performance .status .sts-performace .data {
+  margin: 10px 0 !important;
+}
+.performance .status .sts-performace .data.active {
+  border-radius: 3px;
+  background: #D2E288;
+}
+.performance .status .sts-performace p.listing {
+  color: #000 !important;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 0px;
+  padding: 3px 0;
+}
+.performance .status .leaderboard {
+  width: 55%;
+  padding: 35px 20px;
+}
+.performance .status .leaderboard h5.heading {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.performance .status .leaderboard .region {
+  padding-right: 20px;
+  border-bottom: 2px solid #fff;
+}
+.performance .status .leaderboard .region button.reg {
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  border-radius: 9px;
+  background: #FFF;
+  height: 36px;
+  padding: 5px 20px;
+  border: none;
+}
+.performance .status .leaderboard .region p {
+  color: #A9A9A9;
+  text-align: right;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 5px;
+}
+.performance .status .leaderboard .region p i {
+  margin-left: 5px;
+}
+.performance .status .leaderboard .head {
+  padding: 10px 0;
+}
+.performance .status .leaderboard .head span {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.performance .status .leaderboard .list {
+  display: flex;
+  align-items: center;
+}
+.performance .status .leaderboard .list span {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.performance .status .leaderboard .list .image-name span.image {
+  width: 45px;
+  height: 45px;
+  display: block;
+  background: #fff;
+  border-radius: 50%;
+}
+.performance .status .leaderboard .list .image-name p.name {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 0;
+}
+.performance .status .leaderboard .list .image-name span.company {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.performance .card {
+  padding: 20px 30px;
+  border-radius: 15px;
+  background: #FFF;
+  border: none;
+}
+.performance .card .datas {
+  width: 100%;
+  margin: 0 auto;
+}
+.performance .card .datas table thead tr th {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+  padding: 10px 0;
+}
+.performance .card .datas table tbody tr td {
+  border-bottom: 2px solid #00ADED;
+  padding: 15px 0;
+}
+.performance .card .datas table tbody tr .date, .performance .card .datas table tbody tr .type, .performance .card .datas table tbody tr .point, .performance .card .datas table tbody tr .comment {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.performance .card .datas table tbody tr .comment {
+  font-size: 8px;
+  padding-right: 10px;
+}
+.performance .card .datas .table-pagination p {
+  color: #000;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.performance .card .datas .table-pagination .next-prev {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  align-items: center;
+}
+.performance .card .datas .table-pagination .next-prev span i {
+  color: #806A50;
+  cursor: pointer;
+}
+.performance .card .datas .table-pagination .next-prev span button {
+  height: 25px;
+  width: 25px;
+  background-color: #806A50;
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border-radius: 7px;
+  border: transparent;
+}
+.edit-profile .card {
+  border-radius: 15px;
+  background: #FFF;
+  border: none;
+  padding: 20px;
+}
+.edit-profile .card .profile {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.edit-profile .card .profile .details p.name {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 0px;
+}
+.edit-profile .card .profile .details p.role {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 0px;
+}
+.edit-profile .card .profile .details .date-section {
+  display: flex;
+  justify-content: space-between;
+}
+.edit-profile .card .profile .details .date-section .reg span {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.edit-profile .card .profile .details .date-section .reg-count {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.edit-profile .card .specialize p {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin: 10px 0;
+}
+.edit-profile .card .specialize ul {
+  padding: 0;
+  list-style: none;
+}
+.edit-profile .card .specialize ul li {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  margin: 5px 0px;
+}
+.edit-profile .card .specialize ul li p {
+  color: #000 !important;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 0;
+}
+.edit-profile .card .current-emp p {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+.edit-profile .card .current-emp h5 {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.edit-profile h3.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.edit-profile h6.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.edit-profile .address input {
+  height: 30px;
+  width: 100%;
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  padding: 5px 10px;
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  outline: none;
+}
+.edit-profile .address input::-moz-placeholder {
+  color: #00ADED;
+}
+.edit-profile .address input::placeholder {
+  color: #00ADED;
+}
+.edit-profile .address label {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+.edit-profile .address p.result {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.edit-profile .labels p {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.edit-profile .result {
+  align-items: center;
+}
+.edit-profile .result p {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 0;
+}
+.edit-profile .result button.request {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  border-radius: 9px;
+  background: #806A50;
+  border: none;
+  height: 27px;
+}
+.edit-profile .pirb h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.edit-profile .pirb .card {
+  border-radius: 15px;
+  background: #FFF;
+  border: none;
+  padding: 20px;
+}
+.edit-profile .pirb .card .details label {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 10px;
+}
+.edit-profile .pirb .card .details p {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.edit-profile .pirb .card .details p.status {
+  color: #37AD00;
+}
+.edit-profile .pirb .card .id-card img {
+  width: 90%;
+  margin: 0 auto;
+  margin-bottom: 25px;
+}
+.edit-profile .pirb .card .apply button.apply {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  border-radius: 9px;
+  background: #806A50;
+  height: 27px;
+  border: none;
+  padding: 5px 20px;
+}
+.edit-profile .pirb .personal-details .labels p.result {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.edit-profile .pirb .address {
+  align-items: flex-end;
+}
+.edit-profile .pirb .address button.update {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  border-radius: 9px;
+  border: none;
+  background: #806A50;
+  width: 90%;
+  height: 27px;
+}
+.edit-profile .pirb .performance table thead tr th {
+  border: none;
+}
+.edit-profile .pirb .performance table thead tr th span {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  display: block;
+}
+.edit-profile .pirb .performance table tbody tr td {
+  border-bottom: 2px solid #00ADED;
+  padding: 15px 0;
+}
+.edit-profile .pirb .performance table tbody tr td span {
+  display: block;
+  color: #00ADED;
+  font-family: Poppins;
+  font-style: normal;
+  line-height: normal;
+}
+.edit-profile .pirb .performance table tbody tr td span.certificateno {
+  font-size: 16px;
+  font-weight: 600;
+}
+.edit-profile .pirb .performance table tbody tr td span.date {
+  font-size: 12px;
+  font-weight: 500;
+}
+.edit-profile .pirb .performance table tbody tr td span.qc-type {
+  font-weight: 600;
+  font-size: 14px;
+}
+.edit-profile .pirb .performance table tbody tr td span.qc-route {
+  font-weight: 500;
+  font-size: 12px;
+}
+.cpd-reward h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-style: normal;
+  line-height: normal;
+  font-size: 24px;
+  font-weight: 700;
+}
+.cpd-reward h1.heading span {
+  font-weight: 500;
+  border-radius: 50%;
+  padding: 0px 10px;
+  border: 2px solid #00ADED;
+  font-size: 16px;
+  vertical-align: middle;
+  margin-left: 5px;
+}
+.cpd-reward .reward-progress .card {
+  border-radius: 15px;
+  background: #FFF;
+  border: none;
+  padding: 20px;
+}
+.cpd-reward .reward-progress .card .points p.title {
+  color: #000;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin: 5px 0;
+}
+.cpd-reward .reward-progress .card .points span.point {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.cpd-reward .account-table .card {
+  padding: 35px;
+  border-radius: 15px;
+  background: #FFF;
+}
+.cpd-reward .account-table .card .search input {
+  border-radius: 7px;
+  height: 30px;
+  border: 1px solid #A9A9A9;
+  color: #A9A9A9;
+  padding: 5px 20px;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  outline: none;
+  font-weight: 600;
+  line-height: normal;
+}
+.cpd-reward .account-table .card table thead tr th {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+}
+.cpd-reward .account-table .card table tbody tr td {
+  border-bottom: 2px solid #00ADED;
+  padding: 1.2rem 0.5rem;
+}
+.cpd-reward .account-table .card table tbody tr .activity, .cpd-reward .account-table .card table tbody tr .comment {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.cpd-reward .account-table .card table tbody tr .date, .cpd-reward .account-table .card table tbody tr .point, .cpd-reward .account-table .card table tbody tr .Weight {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.cpd-reward .account-table .card table tbody tr .image {
+  text-align: center;
+}
+.cpd-reward .account-table .card table tbody tr .image span {
+  width: 21px;
+  height: 21px;
+  display: block;
+  background-color: #A9A9A9;
+  border-radius: 50%;
+}
+.cpd-reward .account-table .card table tbody tr .status {
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.cpd-reward .account-table .card table tbody tr .status .not-submit {
+  color: #000;
+}
+.cpd-reward .account-table .card table tbody tr .status .pending {
+  color: #F4D04F;
+}
+.cpd-reward .account-table .card table tbody tr .status .reject {
+  color: #F44F4F;
+}
+.cpd-reward .account-table .card table tbody tr .status .approve {
+  color: #D2E288;
+}
+.cpd-reward .account-table .card .table-pagination {
+  width: 100%;
+  margin: 0 auto;
+}
+.cpd-reward .account-table .card .table-pagination p {
+  color: #000;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 0;
+}
+.cpd-reward .account-table .card .table-pagination .next-prev {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  align-items: center;
+}
+.cpd-reward .account-table .card .table-pagination .next-prev span i {
+  color: #806A50;
+  cursor: pointer;
+}
+.cpd-reward .account-table .card .table-pagination .next-prev span button {
+  height: 25px;
+  width: 25px;
+  background-color: #806A50;
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border-radius: 7px;
+  border: transparent;
+}
+.cpd-reward .activity .card {
+  border-radius: 15px;
+  background: #FFF;
+  border: none;
+  padding: 20px;
+}
+.cpd-reward .activity .card input {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  width: 100%;
+  height: 30px;
+  padding: 0 10px;
+  margin: 10px 0;
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  outline: none;
+}
+.cpd-reward .activity .card textarea {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  height: 145px;
+  width: 100%;
+  padding: 5px 10px;
+  resize: none;
+  margin: 10px 0;
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  outline: none;
+}
+.cpd-reward .activity .card .upload {
+  border-radius: 7px;
+  border: 1px solid #A9A9A9;
+  height: 107px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5px;
+  position: relative;
+  flex-direction: column;
+}
+.cpd-reward .activity .card .upload .dropzone {
+  position: absolute;
+  outline: none !important;
+  height: 120px;
+  cursor: pointer;
+  opacity: 0;
+}
+.cpd-reward .activity .card .upload span.circle {
+  width: 24px;
+  height: 24px;
+  background: #A9A9A9;
+  border-radius: 50%;
+  margin-bottom: 13px;
+}
+.cpd-reward .activity .card .upload p {
+  color: #000;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 5px;
+}
+.cpd-reward .activity .card .upload p label {
+  color: #1400FF;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+}
+.cpd-reward .activity .card .upload span {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.cpd-reward .activity .card .declare {
+  display: inline-flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+.cpd-reward .activity .card .declare label {
+  color: #000;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.cpd-reward .activity .card .declare input[type=checkbox] {
+  width: 20px !important;
+  height: 20px !important;
+  border: 1px solid #A9A9A9;
+  background: #FFF;
+  margin: 0px 5px;
+  background-color: white;
+  border-radius: 8px !important;
+  vertical-align: middle;
+  -webkit-appearance: none;
+  outline: none;
+  cursor: pointer;
+}
+.cpd-reward .activity .card .declare input[type=checkbox]:checked {
+  background: #00ADED;
+}
+.cpd-reward .activity .card button.save {
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  border-radius: 9px;
+  border: 1px solid #806A50;
+  height: 36px;
+  padding: 0px 25px;
+}
+.cpd-reward .activity .card button.submit {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  border-radius: 9px;
+  background: #A9A9A9;
+  line-height: normal;
+  height: 36px;
+  border: transparent;
+  padding: 0 20px;
+}
+.dashboard h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-style: normal;
+  line-height: normal;
+  font-size: 24px;
+  font-weight: 700;
+}
+.dashboard h1.heading span {
+  font-weight: 500;
+  border-radius: 50%;
+  padding: 0px 10px;
+  border: 2px solid #00ADED;
+  font-size: 16px;
+  vertical-align: middle;
+  margin-left: 5px;
+}
+.dashboard .performace-table .status {
+  background-color: #806A50;
+  border-radius: 18px;
+  display: flex;
+}
+.dashboard .performace-table .status .standing {
+  width: 45%;
+  background: #fff;
+  border-radius: 18px;
+  padding: 15px;
+}
+.dashboard .performace-table .status .standing .circle-big {
+  position: relative;
+  width: 134px;
+  height: 134px;
+  margin: 0 auto;
+}
+.dashboard .performace-table .status .standing .circle-big .text {
+  position: absolute;
+  width: 100%;
+  top: 25px;
+  text-align: center;
+}
+.dashboard .performace-table .status .standing .circle-big .text .small {
+  color: #000;
+  font-family: Poppins;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.dashboard .performace-table .status .standing .circle-big .text span {
+  display: block;
+}
+.dashboard .performace-table .status .standing .circle-big .text span.rank {
+  color: #000;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.dashboard .performace-table .status .standing .circle-big .text span.performance {
+  color: #000;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  width: 100px;
+  margin: 0 auto;
+}
+.dashboard .performace-table .status .standing .circle-big .text span.cpd {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.dashboard .performace-table .status .sts-performace h4 {
+  color: #000;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.dashboard .performace-table .status .sts-performace p {
+  color: #fff;
+}
+.dashboard .performace-table .status .sts-performace p.heading {
+  color: #A9A9A9 !important;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 10px;
+}
+.dashboard .performace-table .status .sts-performace .data {
+  margin: 10px 0 !important;
+}
+.dashboard .performace-table .status .sts-performace .data.active {
+  border-radius: 3px;
+  background: #D2E288;
+}
+.dashboard .performace-table .status .sts-performace p.listing {
+  color: #000 !important;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 0px;
+  padding: 3px 0;
+}
+.dashboard .performace-table .status .leaderboard {
+  width: 55%;
+  padding: 35px 20px;
+}
+.dashboard .performace-table .status .leaderboard h5.heading {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.dashboard .performace-table .status .leaderboard .region {
+  padding-right: 20px;
+  border-bottom: 2px solid #fff;
+}
+.dashboard .performace-table .status .leaderboard .region button.reg {
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  border-radius: 9px;
+  background: #FFF;
+  height: 36px;
+  padding: 5px 20px;
+  border: none;
+}
+.dashboard .performace-table .status .leaderboard .region p {
+  color: #A9A9A9;
+  text-align: right;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 5px;
+}
+.dashboard .performace-table .status .leaderboard .region p i {
+  margin-left: 5px;
+}
+.dashboard .performace-table .status .leaderboard .head {
+  padding: 10px 0;
+}
+.dashboard .performace-table .status .leaderboard .head span {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.dashboard .performace-table .status .leaderboard .list {
+  display: flex;
+  align-items: center;
+}
+.dashboard .performace-table .status .leaderboard .list span {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.dashboard .performace-table .status .leaderboard .list .image-name span.image {
+  width: 45px;
+  height: 45px;
+  display: block;
+  background: #fff;
+  border-radius: 50%;
+}
+.dashboard .performace-table .status .leaderboard .list .image-name p.name {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 0;
+}
+.dashboard .performace-table .status .leaderboard .list .image-name span.company {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.dashboard .dashabord-audit-statement h1.heading {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.dashboard .dashabord-audit-statement .status-table .card {
+  padding: 15px 30px;
+  border-radius: 15px;
+  background: #FFF;
+  border: none;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .status-count {
+  display: flex;
+  gap: 15px;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .status-count button.list {
+  text-wrap: wrap;
+  height: 54px;
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  border-radius: 9px;
+  border: 1px solid #806A50;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .status-count button.list span {
+  color: #806A50;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  display: block;
+  line-height: normal;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .status-count button.list.active {
+  background: #806A50;
+  color: #FFF !important;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .status-count button.list.active span {
+  color: #fff;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .failed-ratio {
+  float: right;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .failed-ratio .circle-big {
+  position: relative;
+  width: 95px;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .failed-ratio .circle-big .text {
+  position: absolute;
+  text-align: center;
+  left: 0;
+  right: 0;
+  top: 25px;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .failed-ratio .circle-big .text span.rank {
+  color: #000;
+  font-family: Poppins;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  display: block;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .failed-ratio .circle-big .text span.performance {
+  color: #000;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  width: 70%;
+  display: block;
+  margin: 0 auto;
+}
+.dashboard .dashabord-audit-statement .status-table .card .progress-status .failed-ratio .circle-big svg.success {
+  position: absolute;
+  right: 0;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table thead tr th {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+  padding: 10px 0px;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table thead tr th span {
+  display: block;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table tbody tr:last-child td {
+  border-bottom: none;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table tbody tr td {
+  border-bottom: 2px solid #00ADED;
+  padding: 15px 0;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table tbody tr .status {
+  color: #FFF;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table tbody tr .status span {
+  border-radius: 19px;
+  display: block;
+  width: -moz-max-content;
+  width: max-content;
+  padding: 7px 15px;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table tbody tr .status .refix {
+  background: #F44F4F;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table tbody tr .status .pending {
+  background: #F4D04F;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table tbody tr .status .complete {
+  background: #D2E288;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table tbody tr .coc-no {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.dashboard .dashabord-audit-statement .status-table .datas table tbody tr .coc-no span.date {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  display: block;
+}
+.dashboard .statement .card {
+  padding: 15px 30px;
+  border-radius: 15px;
+  background: #FFF;
+  border: none;
+}
+.dashboard .statement .card .coc-statement table thead tr th {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+}
+.dashboard .statement .card .coc-statement table tbody tr td {
+  border-bottom: 2px solid #00ADED;
+  padding: 25px 0;
+}
+.dashboard .statement .card .coc-statement table tbody tr .coc-no {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.dashboard .statement .card .coc-statement table tbody tr .status {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.dashboard .statement .card .coc-statement table tbody tr .status span {
+  font-size: 12px;
+  font-weight: 500;
+  display: block;
+}
+.dashboard .statement .card .coc-statement table tbody tr .type {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.dashboard .statement .card .coc-statement table tbody tr .Adress {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 12.8px;
+}
+.dashboard .statement .card .coc-statement table tbody tr .date {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.dashboard .statement .card .coc-statement table tbody tr .action {
+  color: #00ADED;
+}
+.dashboard .messages .card {
+  padding: 30px 15px;
+  border-radius: 15px;
+  background: #FFF;
+  border: none;
+}
+.dashboard .messages .card .message-container {
+  height: 400px;
+  overflow-y: scroll;
+  padding: 0 15px;
+}
+.dashboard .messages .card .message-container::-webkit-scrollbar {
+  width: 3px;
+  border-radius: 10px;
+}
+.dashboard .messages .card .message-container::-webkit-scrollbar-track {
+  background: #EDEDED;
+}
+.dashboard .messages .card .message-container::-webkit-scrollbar-thumb {
+  background: #A9A9A9;
+  border-radius: 10px;
+}
+.dashboard .messages .card .message-container::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+.dashboard .messages .card .message-container .message-body {
+  border-bottom: 1px solid #1975FF;
+}
+.dashboard .messages .card .message-container .message-body .header p {
+  color: #00ADED;
+  font-family: Poppins;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 10px;
+}
+.dashboard .messages .card .message-container .message-body .header p.completed {
+  color: #A9A9A9 !important;
+}
+.dashboard .messages .card .message-container .message-body .header span {
+  display: block;
+  height: 20px;
+}
+.dashboard .messages .card .message-container .message-body p.message-content {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.dashboard .messages .card .message-container .message-body .footer p {
+  color: #A9A9A9;
+  font-family: Poppins;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+/*added on 19/10/2024 by mathi*/
+table#id_Card, table#id_Card_back {
+    border: 1px solid #f5f9fc;
+    box-shadow: 1px 4px 14px rgba(0, 0, 0, 0.44);
+    position: relative;
+    max-width: 350px;
+}
+#id_Card_back tr td {
+    padding: 5px;
+}
+#id_Card_back p {
+    font-size: 9px;
+    font-weight: 500;
+    width: auto;
+    display: inline-block;
+}
+#id_Card_back ul li {
+  margin: 2px 0 4px 0;
+  font-weight: 500;
+}
+#id_Card_back ul {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+p.back_license {
+    font-size: 18px !important;
+    font-weight: 500 !important;
+}
+.add_style {
+    width: 100% !important;
+    text-align: right;
+}
+.emp_title {
+    text-align: left;
+}
+.qualificationyear_wrapper {
+    margin-left: 0;
+}
+#id_Card_back td div {
+    width: auto;
+    display: inline-block;
+    margin: 0 15px 0 15px;
+}
+.learner_plumber .add_idcard_color{
+    background-color: #009b00 !important;
+}
+.learner_plumber .id_admin {
+    border: 2px solid #009b00 !important;
+}
+.qualified_plumber .id_admin {
+    border: 2px solid #804000 !important;
+}
+.qualified_plumber .add_idcard_color {
+    background-color: #804000 !important;
+}
+.qualified_plumber p.back_license {
+    white-space: nowrap;
+}
+.master_plumber .add_idcard_color {
+    background-color: #ff8000 !important;
+    color: #fff;
+}
+.director_plumber .add_idcard_color {
+    background-color: #ffff00 !important;
+    color: #000 !important;
+}
+.director_plumber .id_admin{
+    border: 2px solid #ff0 !important;
+}
+.technical_assistant .add_idcard_color{
+    background-color: #00f !important;
+}
+.technical_assistant .id_admin {
+    border: 2px solid #00f !important;
+}
+.technical_assistant p.back_license {
+    white-space: nowrap;
+    margin: -132px !important;
+    font-size: 19px !important;
+}
+.technical_operator p.back_license {
+    margin: -120px !important;
+}
+.technical_operator .alter_img img{
+    display: none;
+}
+.licensed_plumber .id_admin {
+    border: 2px solid #e80000 !important;
+}
+.licensed_plumber .add_idcard_color {
+    background-color: #e80000 !important;
+}
+.licensed_plumber p.back_license {
+    white-space: nowrap;
+}
+#id_Card_back br {
+   display: none;
+}
+.label-note {
+   font-size: 11px;
+}
+input.same_as_chk{
+    height: fit-content !important;
+    width: fit-content !important;
+    position: absolute;
+}
+p.chklabel{
+  padding-left: 17px;
+}
+@media only screen and (min-width: 1367px) and (max-width:2000px ) {
+    table#id_Card, table#id_Card_back {
+        width: 100%;
+        max-width: 98% !important;!i;!;
+        margin-bottom: 10px !important;!i;!;
+    }
+}
+@media only screen and (min-width: 2001px) and (max-width: 3000px ) { 
+    table#id_Card, table#id_Card_back {
+        width: 100%;
+        max-width: 68% !important;!i;!;
+    }
+}
+@media only screen and (min-width: 3001px) and (max-width: 4000px ) { 
+    table#id_Card, table#id_Card_back {
+        width: 100%;
+        max-width: 60% !important;!i;!;
+    }
+}
+/ media query /
+@media only screen and (max-width: 992px) {
+  .licensed_plumber table#id_Card_back tbody.rght-rotate-txt tr {
+      height: auto !important;
+  }
+  
+  table#id_Card tr, table#id_Card_back tr {width: 100%;display: inline-block;height: auto !important;}
+  
+  table#id_Card tr td, table#id_Card_back tr td {width: 100%;display: inline-block;height: auto !important;border: none !important;}
+  
+  table#id_Card, table#id_Card_back {table-layout: fixed;width: 100%;height: auto !important;margin-bottom: 30px;}
+  
+  #id_Card p.license {position: initial;margin: 0;}
+  
+  #id_Card img.id_logo {width: 80%;}
+  
+  #id_Card_back tbody {width: 100% !important;}
+  
+  p.back_license {transform: none !important;margin: 0 !important;}
+  
+  #id_Card p {margin: 0 0 10px 0;}
+  
+  #id_Card img.id_admin {width: 70%;margin-left: 0; height: 176px; object-fit: contain;}
+  
+  #id_Card_back p {margin-left: 0 !important;text-align: center;}
+  
+  #id_Card_back ul li {text-align: left;}
+  
+  #id_Card_back td div {margin-top: 8px;}
+  
+  .accordion .card-header button.btn.btn-link:after {right: 8px;}
+}
+#id_Card_back p.first-card-txt {
+    font-size: 7px;
+    margin: 0;
+    line-height: 1.5;
+}
+#id_Card_back tr td.curr_emptxt {
+    padding-left: 0;
+    padding-right: 0;
+}
+.learner_plumber #id_Card_back p.back_license { 
+    margin: -64px !important; 
+    white-space: nowrap;  
+} 
+.licensed_plumber #id_Card_back p.back_license{ 
+    margin: -69px !important;
+      
+} 
+.qualified_plumber #id_Card_back p.back_license{  
+    margin: -69px !important; 
+}
+.master_plumber #id_Card_back td.curr_emptxt p.emp_title, 
+.licensed_plumber #id_Card_back td.curr_emptxt p.emp_title, 
+.qualified_plumber #id_Card_back td.curr_emptxt p.emp_title{
+    margin-left: 0;
+    font-weight: 600;
+    width: 49%;
+    float: left;
+    margin: 0; 
+}
+#id_Card_back td.curr_emptxt p.emp_title{
+    padding-left: 10px;
+    font-size: 10px;
+    font-weight: 600;
+}
+.master_plumber #id_Card_back td.curr_emptxt p.plumber_name.add_style,
+.licensed_plumber #id_Card_back td.curr_emptxt p.plumber_name.add_style,
+.qualified_plumber #id_Card_back td.curr_emptxt p.plumber_name.add_style {
+    display: inline-block;
+    width: 49% !important;
+    text-align: center;
+    margin: 0;
+ }
+.master_plumber #id_Card_back p.alter_lost_veri, 
+.licensed_plumber #id_Card_back p.alter_lost_veri,
+.qualified_plumber #id_Card_back p.alter_lost_veri
+ {
+    text-align: left;
+    color: #4d4d4d;
+    margin: 0;
+}
+#id_Card_back p.alter_lost_veri{
+    font-size: 8px;
+}
+#id_Card_back p.alter_lost_veri{
+    padding: 5px 0 0px 10px;
+    margin-bottom: 0 !important; 
+}
+.technical_operator #id_Card_back p.alter_lost_veri
+{
+    color: #4d4d4d;
+}
+
+.learner_plumber #id_Card_back p.alter_lost_veri,
+.technical_assistant  #id_Card_back p.alter_lost_veri {
+    text-align: left;
+    color: #4d4d4d;
+}
+#id_Card_back td.add_width.img-txt span {
+    margin-left: 0px;
+    float: left;
+    padding-right: 0px;
+}
+.master_plumber p.back_license {
+   margin: -69px !important;
+   font-size: 15px !important;
+}
+td.add_idcard_color{
+    padding: 6px 20px 6px 20px !important;
+}
+#id_Card_back td.add_width.img-txt span p{
+    margin: 0;
+    width: 15px;
+    height: 15px;
+}
+#id_Card_back td .txt-img-card {
+    margin: 0;
+    font-size: 8px;
+    line-height: 1;
+}
+.txt-img-card {
+    padding-right: 30px;
+    height: 19px;
+    display: flex !important;
+    vertical-align: middle;
+    align-items: center;
+}
+
+.learner_plumber #id_Card_back td.curr_emptxt p.emp_title,
+.technical_assistant #id_Card_back td.curr_emptxt p.emp_title,
+.technical_operator #id_Card_back td.curr_emptxt p.emp_title  {
+    font-weight: 600;
+    text-align: left;
+}
+.learner_plumber #id_Card_back td.curr_emptxt p.plumber_name.add_style,
+.technical_assistant #id_Card_back td.curr_emptxt p.plumber_name.add_style,
+.technical_operator #id_Card_back td.curr_emptxt p.plumber_name.add_style  {
+    text-align: left;
+}
+.alter_img img {
+    position: absolute;
+    right: 43%;
+    margin-top: 30px;
+}
+table#id_Card_back img {
+    position: unset;
+    margin-top: 0;    
+}
+.licensed_plumber #id_Card_back span.curr_txts,
+.qualified_plumber #id_Card_back span.curr_txts,
+.master_plumber #id_Card_back span.curr_txts {
+    display: inline-block;
+    width: 100%;
+    margin: 0;
+    border-bottom: 1px solid #000;
+    padding-bottom: 0px;
+}
+.learner_plumber #id_Card_back span.curr_txts,
+.technical_assistant #id_Card_back span.curr_txts,
+.technical_operator #id_Card_back span.curr_txts {
+    margin: 0;
+}
+p.vrfy {
+    font-size: 8px !important;
+    text-align: left;
+    float: left;
+    margin: 0px 0 3px 10px;
+}
+td.curr_emptxt + td p {
+    font-weight: 600 !important;
+}
+td.curr_emptxt + td {
+    text-align: left;
+    padding-left: 10px !important;
+}
+#id_Card_back td .txt-img-card{ 
+    margin-left: 0;
+    margin-right: 0;
+    float: left;
+    width: 45%;
+    padding-left: 7px;
+    
+} 
+#id_Card_back td.curr_emptxt {
+    padding: 0 !important;
+    padding-top: 0px !important;
+    width: 360px;
+    vertical-align: top;
+    text-align: left;
+} 
+#id_Card_back span.curr_txts {
+    height: 60px;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+#id_Card_back tbody.rght-rotate-txt tr {
+    height: 245px !important;
+} 
+@media only screen and (min-width: 993px) and (max-width: 1249px) {
+   table#id_Card_back tbody.rght-rotate-txt tr {
+    width: 100% !important;
+  }
+    .add_top_value .alter_img {
+        max-width: 462px !important;
+    }
+    .row.add_top_value .col-md-6 {
+    flex: 100%;
+    max-width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+}
+@media only screen and (min-width: 993px) and (max-width: 1249px) {
+  table#id_Card tr td, table#id_Card_back tr td {
+    width: auto;
+    height: auto !important;
+  }
+    .technical_operator p.back_license{
+        margin: -121px !important;
+    }
+  
+  #id_Card_back p.back_license {
+    transform: rotate(0deg) !important;
+        margin: -128px !important;
+  }
+  .mini-sidebar .scroll-sidebar{
+    width: 100%;
+  }
+  .mini-sidebar .sidebar-nav #sidebarnav li a{
+    width: 100%;
+  }
+   
+}
+@media screen and (min-width: 1367px){
+    .adt-sttment--scrollng .card-body table td {
+      font-size: 10px;
+  }
+  
+  .adt-sttment--scrollng .card-body thead th, .adt-sttment--scrollng .card-body table.dataTable thead td {
+      font-size: 10px;
+  }
+}
+.idcard_icon img {background: #fff;}
+#id_Card_back td.add_width.img-txt span:nth-child(4n + 1) {
+    clear: both;
+}
+#id_Card_back td.add_width.img-txt span{
+    line-height: 1;
+}
+#id_Card_back tbody:first-child tr:first-child td {
+    padding: 6px 75px 6px 16px !important;
+}
+td.add_width.img-txt {
+    height: 100px;
+    vertical-align: top;
+    padding-left: 10px !important;!i;!;
+}
+.spclizatn---sctn {
+    padding-top: 0px !important;
+}
+.spclizatn---sctn p, .spclizatn---sctn div {
+    font-size: 11px !important;
+    margin-top: 0 !important;
+}
+.spclizatn---sctn p {
+    margin-bottom: 0;
+}
+.add_width.empty-data {
+    height: 122px;
+}
+.rght-rotate-txt{
+    width: 10%;
+    display: inline-block;
+    float: right;
+    position: absolute;
+    top: 0;
+    right: 10px;
+    height: 205px;
+}
+td.spclizatn---sctn {
+    padding-right: 48px !important;
+}
+.technical_assistant .alter_img img,
+.learner_plumber .alter_img img{
+    display: none;
+}
+#id_Card_back img {
+    display: block;
+}
+#id_Card_back span.curr_txts{
+    border-bottom: 1px solid #000;
+}
+tr.dynmci---icns {
+    display: none;
+}
+.spclizatn---sctn div{
+    width: 100% !important;
+    margin: 0 0 0 10px !important;
+}
+.licensed_plumber .solar---img, 
+.licensed_plumber .slr--wtr-ttle, 
+.licensed_plumber .heat---img, 
+.licensed_plumber .heat---ttle, 
+.licensed_plumber .gas---img, 
+.licensed_plumber .gas-title,
+.qualified_plumber .solar---img, 
+.qualified_plumber .slr--wtr-ttle, 
+.qualified_plumber .heat---img, 
+.qualified_plumber .heat---ttle, 
+.qualified_plumber .gas---img, 
+.qualified_plumber .gas-title,
+.technical----operator--top--cntnt,
+.technical----operator--static-icons,
+.back--crd--logo,
+.tchn--asiiisss{
+    display: none !important;
+}
+.technical_operator #id_Card_back p.alter_lost_veri{
+    font-size: 12px;
+    margin-bottom: 15px !important;
+}
+.technical_operator #id_Card_back td.curr_emptxt{
+    vertical-align: middle;
+}
+.technical_assistant #id_Card_back td.curr_emptxt,
+.learner_plumber #id_Card_back td.curr_emptxt{
+    vertical-align: middle;
+}
+.technical_assistant #id_Card_back span.curr_txts,
+.technical_operator #id_Card_back span.curr_txts,
+.learner_plumber #id_Card_back span.curr_txts{
+    border-bottom: 0px;
+}
+@media only screen and (max-width: 1200px) {
+  .table-responsive.m-t-40 {
+    height: auto !important;
+  }
+}
+.row.add_top_value {
+    margin-bottom: 22px !important;
+}
+div#plumberaccordion {
+    margin-top: 20px !important;
+}
+#id_Card_back p.back_license{transform: rotate(-90deg) !important;}
+.chatbar_options div {
+    position: absolute;
+    background: #efefef;
+    padding: 5px 20px;
+    z-index: 1;
+}
+.alter_img {
+    position: relative;
+}
+.edit-profile .pirb .card .id-card #id_Card_back tr td.add_idcard_color {
+    padding: 0 !important;!i;!;
+    width: 50px;
+    transform: translateX(10px);
+}
+.edit-profile .pirb .card .id-card table#id_Card tbody tr td:first-child {
+    padding: 5px 0 0 10px;
+}
+.edit-profile .pirb .card .id-card table#id_Card tbody tr td:nth-child(2) {
+    padding: 5px 10px 0 0;
+}
+.edit-profile .pirb .card #id_Card_back  img {
+    width: 100% !important;!i;!;
+}
+.row.add_top_value.master_plumber .col-md-6 {
+    width: 100%;
+}

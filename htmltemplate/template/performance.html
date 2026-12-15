@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <title>audit-IT</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+        <link href="https://staging.audit-it.co.za/htmltemplate/css/custom.css" rel="stylesheet"/>
+
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="audit-it">
+            <div class="sidebar">
+                <nav class="sidebar">
+                    <div class="header--content">
+                        <!-- Sidebar Header -->
+                        <div class="sidebar-header text-center">
+                            <!-- <img src="profile-image.jpg" alt="Profile Image" class="rounded-circle my-3" style="width: 82px;height: 82px;"> -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 82 82"
+                                fill="none">
+                                <circle cx="41" cy="41" r="41" fill="white" />
+                            </svg>
+                            <div class="user-info">
+                                <h5 class="name">Jaques</h5>
+                                <p class="role">Van Der Westhuizen</p>
+                                <div class="user-details">
+                                    <span class="text-start">Reg no.</span>
+                                    <p class="text-end">7647/18</p>
+                                </div>
+                                <div class="user-details">
+                                    <span class="text-start">Renewal</span>
+                                    <p class="text-end">01/03/2023</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sidebar Menu -->
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                        viewBox="0 0 18 18" fill="none">
+                                        <circle cx="9" cy="9" r="9" fill="white" />
+                                    </svg> My COC</a>
+                            </li>
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                        viewBox="0 0 18 18" fill="none">
+                                        <circle cx="9" cy="9" r="9" fill="white" />
+                                    </svg> My CPD</a>
+                            </li>
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                        viewBox="0 0 18 18" fill="none">
+                                        <circle cx="9" cy="9" r="9" fill="white" />
+                                    </svg> My Audits</a>
+                            </li>
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                        viewBox="0 0 18 18" fill="none">
+                                        <circle cx="9" cy="9" r="9" fill="white" />
+                                    </svg> My Accounts</a>
+                            </li>
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                        viewBox="0 0 18 18" fill="none">
+                                        <circle cx="9" cy="9" r="9" fill="white" />
+                                    </svg> Performance</a>
+                            </li>
+                        </ul>
+
+                        <!-- Sidebar Buttons -->
+                        <div class="sidebar-buttons text-center mt-4">
+                            <button class="sidebar-btn">Switch to Company</button>
+                            <button class="sidebar-btn">Go to IOPSA Training</button>
+                            <button class="sidebar-btn">Go to PIRB Online</button>
+                        </div>
+
+                        <!-- Edit and Logout -->
+                        <div class="sidebar-edit-logout mt-4">
+                            <ul class="edit-logout list-unstyled">
+                                <li>
+                                    <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34"
+                                            viewBox="0 0 34 34" fill="none">
+                                            <circle cx="17" cy="17" r="17" fill="white" />
+                                        </svg> Edit Profile</a>
+                                </li>
+                                <li>
+                                    <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34"
+                                            viewBox="0 0 34 34" fill="none">
+                                            <circle cx="17" cy="17" r="17" fill="white" />
+                                        </svg> Logout</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Sidebar Icons -->
+                        <div class="sidebar-icons text-center mt-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44"
+                                fill="none">
+                                <circle cx="22" cy="22" r="22" fill="white" />
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44"
+                                fill="none">
+                                <circle cx="22" cy="22" r="22" fill="white" />
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44"
+                                fill="none">
+                                <circle cx="22" cy="22" r="22" fill="white" />
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44"
+                                fill="none">
+                                <circle cx="22" cy="22" r="22" fill="white" />
+                            </svg>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div class="content">
+                <div class="performance">
+                    <h1 class="heading">PERFORMANCE STATUS<span>i</span></h1>
+                    <div class="row">
+                        <div class="status-table col-md-7">
+                            <div class="status">
+                                <div class="standing">
+                                    <div class="circle-big">
+                                        <div class="text">
+                                            <span class="rank">Rank #12</span>
+                                            <span class="performance">Overall
+                                                Performance</span>
+                                            <span class="small">56.9</span>
+                                            <span class="cpd">based on CPD</span>
+                                        </div>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="134" height="134"
+                                            viewBox="0 0 134 134" fill="none">
+                                            <path
+                                                d="M134 67C134 104.003 104.003 134 67 134C29.9969 134 0 104.003 0 67C0 29.9969 29.9969 0 67 0C104.003 0 134 29.9969 134 67ZM9.68293 67C9.68293 98.6553 35.3447 124.317 67 124.317C98.6553 124.317 124.317 98.6553 124.317 67C124.317 35.3447 98.6553 9.68293 67 9.68293C35.3447 9.68293 9.68293 35.3447 9.68293 67Z"
+                                                fill="#D4D4D4" />
+                                            <path
+                                                d="M67 4.68815C67 2.09896 69.1018 -0.0170794 71.6846 0.16392C84.645 1.07214 97.0995 5.73362 107.503 13.6283C119.154 22.4702 127.592 34.882 131.528 48.9689C135.464 63.0558 134.683 78.0438 129.303 91.6449C123.923 105.246 114.24 116.713 101.732 124.295C89.2239 131.877 74.5785 135.158 60.0313 133.637C45.4841 132.115 31.8344 125.875 21.1659 115.87C10.4974 105.864 3.3962 92.6416 0.946436 78.2217C-1.24087 65.3467 0.387245 52.1485 5.57692 40.2379C6.61116 37.8642 9.45941 36.9796 11.755 38.1772C14.0505 39.3749 14.9213 42.2006 13.9142 44.5859C9.6558 54.6711 8.34592 65.7948 10.1903 76.6513C12.2972 89.0532 18.4046 100.425 27.5801 109.031C36.7557 117.636 48.4952 123.003 61.0066 124.311C73.5179 125.62 86.1138 122.798 96.8712 116.277C107.629 109.756 115.957 99.8936 120.584 88.1959C125.211 76.4983 125.883 63.6078 122.498 51.4923C119.112 39.3768 111.855 28.7019 101.834 21.0974C93.0624 14.4404 82.5943 10.4564 71.6831 9.56686C69.1024 9.35647 67 7.27735 67 4.68815Z"
+                                                fill="#D2E288" />
+                                        </svg>
+                                    </div>
+                                    <div class="sts-performace text-center">
+                                        <p>View Performance</p>
+                                        <h4>YOUR STANDINGS</h4>
+                                        <div class="row m-0">
+                                            <div class="col-md-3 p-0">
+                                                <p class="heading">
+                                                    Position
+                                                </p>
+                                            </div>
+                                            <div class="col-md-6 p-0">
+                                                <p class="heading">
+                                                    Name
+                                                </p>
+                                            </div>
+                                            <div class="col-md-3 p-0">
+                                                <p class="heading">
+                                                    Points
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="row data m-0">
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    151
+                                                </p>
+                                            </div>
+                                            <div class="col-md-6 p-0">
+                                                <p class="listing">
+                                                    Richard Smith
+                                                </p>
+                                            </div>
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    60
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="row data m-0">
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    152
+                                                </p>
+                                            </div>
+                                            <div class="col-md-6 p-0">
+                                                <p class="listing">
+                                                    Richard Smith
+                                                </p>
+                                            </div>
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    58
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="row data active m-0">
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    153
+                                                </p>
+                                            </div>
+                                            <div class="col-md-6 p-0">
+                                                <p class="listing">
+                                                    Jaques Van Der Westhuizen
+                                                </p>
+                                            </div>
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    56.9
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="row data m-0">
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    154
+                                                </p>
+                                            </div>
+                                            <div class="col-md-6 p-0">
+                                                <p class="listing">
+                                                    Richard Smith
+                                                </p>
+                                            </div>
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    53.2
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="row data m-0">
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    155
+                                                </p>
+                                            </div>
+                                            <div class="col-md-6 p-0">
+                                                <p class="listing">
+                                                    Richard Smith
+                                                </p>
+                                            </div>
+                                            <div class="col-md-3 p-0">
+                                                <p class="listing">
+                                                    49.1
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="leaderboard">
+                                    <h5 class="heading">LEADERBOARD</h5>
+                                    <div class="region text-end">
+                                        <button class="reg">Region</button>
+                                        <p>Gauteng<i class="fa-solid fa-angle-left"></i></p>
+                                    </div>
+                                    <div class="head d-flex justify-content-between">
+                                        <span>Pos</span>
+                                        <span>Points</span>
+                                    </div>
+                                    <div class="list row m-0 mb-2">
+                                        <div class="col-md-1 p-0">
+                                            <span>1</span>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <div class="row image-name">
+                                                <div class="col-md-3 p-0">
+                                                    <span class="image"></span>
+                                                </div>
+                                                <div class="col-md-9 p-0">
+                                                    <p class="name">Lea Smith</p>
+                                                    <span class="company">DNL Consultants</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1 p-0">
+                                            <span>99</span>
+                                        </div>
+                                    </div>
+                                    <div class="list row m-0 mb-2">
+                                        <div class="col-md-1 p-0">
+                                            <span>2</span>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <div class="row image-name">
+                                                <div class="col-md-3 p-0">
+                                                    <span class="image"></span>
+                                                </div>
+                                                <div class="col-md-9 p-0">
+                                                    <p class="name">Name</p>
+                                                    <span class="company">Company</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1 p-0">
+                                            <span>99</span>
+                                        </div>
+                                    </div>
+                                    <div class="list row m-0 mb-2">
+                                        <div class="col-md-1 p-0">
+                                            <span>3</span>
+                                        </div>
+                                        <div class="col-md-10">
+                                            <div class="row image-name">
+                                                <div class="col-md-3 p-0">
+                                                    <span class="image"></span>
+                                                </div>
+                                                <div class="col-md-9 p-0">
+                                                    <p class="name">Name</p>
+                                                    <span class="company">Company</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1 p-0">
+                                            <span>99</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h1 class="heading mt-3 mb-2">Performance Points<span>i</span></h1>
+                    <div class="row">
+                        <div class="col-md-9">
+                            <div class="card">
+                                <div class="datas">
+                                    <table class="table">
+                                        <thead>
+                                            <tr class="row m-0">
+                                                <th class="col-md-2">Date of Performance</th>
+                                                <th class="col-md-2">Performance Type</th>
+                                                <th class="col-md-6">Comments</th>
+                                                <th class="col-md-2">Points</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="row m-0">
+                                                <td class="col-md-2 date">01-05-2023</td>
+                                                <td class="col-md-2 type">CPD</td>
+                                                <td class="col-md-6 comment">Performance allocated for “CPD ACtivity Name”.</td>
+                                                <td class="col-md-2 point">9</td>
+                                            </tr>
+                                            <tr class="row m-0">
+                                                <td class="col-md-2 date">01-05-2023</td>
+                                                <td class="col-md-2 type">CPD</td>
+                                                <td class="col-md-6 comment">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</td>
+                                                <td class="col-md-2 point">9</td>
+                                            </tr>
+                                            <tr class="row m-0">
+                                                <td class="col-md-2 date">01-05-2023</td>
+                                                <td class="col-md-2 type">CPD</td>
+                                                <td class="col-md-6 comment">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</td>
+                                                <td class="col-md-2 point">9</td>
+                                            </tr>
+                                            <tr class="row m-0">
+                                                <td class="col-md-2 date">01-05-2023</td>
+                                                <td class="col-md-2 type">CPD</td>
+                                                <td class="col-md-6 comment">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</td>
+                                                <td class="col-md-2 point">9</td>
+                                            </tr>
+                                            <tr class="row m-0">
+                                                <td class="col-md-2 date">01-05-2023</td>
+                                                <td class="col-md-2 type">CPD</td>
+                                                <td class="col-md-6 comment">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</td>
+                                                <td class="col-md-2 point">9</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    <div class="row table-pagination m-0">
+                                        <div class="col-md-6 text-start p-0">
+                                            <p>Showing 1 to 5 of 200 entries</p>
+                                        </div>
+                                        <div class="col-md-6 text-end p-0">
+                                            <div class="next-prev">
+                                                <span><i class="fa-solid fa-chevron-left"></i></span>
+                                                <span><button>1</button></span>
+                                                <span><button>2</button></span>
+                                                <span><i class="fa-solid fa-chevron-right"></i></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

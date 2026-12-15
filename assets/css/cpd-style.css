@@ -1,0 +1,859 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	/*vertical-align: baseline;*/
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+    font-family: 'Inter';
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-ExtraLight.woff2') format('woff2'),
+        url('../fonts/Inter-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Light.woff2') format('woff2'),
+        url('../fonts/Inter-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Medium.woff2') format('woff2'),
+        url('../fonts/Inter-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Regular.woff2') format('woff2'),
+        url('../fonts/Inter-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Thin.woff2') format('woff2'),
+        url('../fonts/Inter-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-SemiBold.woff2') format('woff2'),
+        url('../fonts/Inter-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Black.woff2') format('woff2'),
+        url('../fonts/Inter-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-Bold.woff2') format('woff2'),
+        url('../fonts/Inter-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/Inter-ExtraBold.woff2') format('woff2'),
+        url('../fonts/Inter-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/*****Performance Status Style Code Start*****/
+
+section.wrapper-content {
+    padding: 40px;
+    background-color: #f8f8f8;
+}
+.performance-status {
+    border: 1px solid #ddd;
+    background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 5px;
+}
+.performance-status h2 {
+    color: #000;
+    font-size: 20px;
+    padding-bottom: 10px;
+    font-family: 'Inter';
+    font-weight: 500;
+}
+.perform-box {
+    display: inline-block;
+    width: 100%;
+}
+/*.perform-circle {
+    float: left;    
+	text-align: center;
+}
+.perform-circle img {
+    width: 60px;
+    padding-top: 15px;
+}
+.perform-circle h5 span {
+    display: block;
+    font-size: 22px;
+    padding-top: 5px;
+}
+.perform-circle h5 {
+    font-size: 14px;    
+    font-weight: 600;
+    position: relative;
+    top: -20px;
+    color: #000;
+}*/
+.perform-circle {
+    float: left;
+    border: 12px solid #f4f4f4;
+    text-align: center;
+    height: 150px;/*180px;*/
+    width: 150px;/*180px;*/
+    border-radius: 50%;
+   /* padding-top: 10px;/*20px;*/
+}
+.perform-circle img {
+    width: 75px;
+}
+.perform-circle h5 span {
+    display: block;
+    font-size: 22px;
+    padding-top: 5px;
+}
+.perform-circle h5 {
+    font-size: 14px;
+    font-family: 'Inter';
+    font-weight: 600;
+}
+.perform-btn {
+    float: right;
+    width: 150px;/*180px;*/
+    padding-top: 50px;
+}
+.perform-btn button.btn.btn-info, .perform-btn a.btn.btn-info {
+    background-color: #48bade;
+    margin-bottom: 12px;
+    border: 1px solid #48bade;
+    width: 100%;
+}
+.perform-btn button.btn.btn-info:hover, .perform-btn a.btn.btn-info:hover {
+    background-color: #298cab;
+}
+
+.premium-grid {
+    width: 100%;
+    display: flex;
+}
+.premium-list {
+    width: 20%;
+    border: 1px solid #ddd;
+    height: 225px;/*255px;*/
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px 0px;
+    position: relative;
+    margin-right: 2%;
+    background-color: #fff;
+}
+.premium-list:last-child {
+    margin-right: 0!important;
+}
+.premium-list img {
+    width: 70px;
+    height: 70px;
+}
+.premium-list h3 {
+    padding: 10px 0px;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+.premium-list span.premium-number {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px 0px;
+    display: block;
+}
+.premium-list h5 {
+    position: absolute;
+    bottom: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 18px;
+    width: 100%;
+}
+.premium-list h5 span.acheived-color {
+    text-align: center;
+    color: #56b456;
+}
+.premium-list h5 em {
+    font-size: 12px;
+    padding-left: 5px;
+    text-transform: none;
+}
+/*****Performance Status Style Code End*****/
+
+
+/*****Active CPD Table Code Start*****/
+
+.active-cpd-points {
+    padding: 40px 0px;
+}
+.cpd-points-cnt {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding-bottom: 10px;
+}
+.cpd-points-cnt h5 {
+    font-size: 17px;
+    padding: 20px 20px;
+    font-weight: 600;
+}
+.cpd-points-cnt h5 span a {
+    display: inline-block;
+    float: right;
+    font-size: 12px;
+    color: #7788c9;
+    transition: all ease-in-out .3s;
+}
+.cpd-points-cnt h5 span a i {
+    padding-left: 5px;
+}
+.cpd-points-cnt h5 span a:hover {
+    color: #a0d568;
+    transition: all ease-in-out .3s;
+    text-decoration: none;
+}
+.cpd-points-cnt div#DataTables_Table_0_length {    padding-left: 30px;}div#DataTables_Table_0_length label {    font-size: 13px;    font-weight: 600;}.cpd-points-cnt div#DataTables_Table_0_filter {    font-size: 14px;    padding-right: 30px;    margin-bottom: 20px;}.table.cpdtable {    padding-top: 0;    border-top: 1px solid #ddd;}
+.cpd-points-cnt .dataTables_info {
+    padding-left: 20px;
+    padding-top: 18px!important;
+    font-size: 13px;
+    font-weight: 600;
+}
+.cpd-points-cnt .dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: 0.5em 0em;
+    font-size: 13px;
+    font-weight: 600;
+}
+.cpd-points-cnt table {
+    margin-bottom: 0;    
+    width: 100%;
+    xheight: 550px;
+}
+.cpd-points-cnt table th {
+    color: #a5a5a5;
+    font-size: 12px;
+    font-weight: 500;
+    border: 0px;
+}
+.cpd-points-cnt table th i {
+    position: absolute;
+    padding-left: 2px;
+}
+.cpd-points-cnt table thead tr {
+    border-top: 1px solid #ddd;
+}
+.cpd-points-cnt table tr {
+    border-bottom: 1px solid #ddd;    
+}
+.cpd-points-cnt tbody tr:nth-child(even):hover {
+    background-color: #f5f9fc;
+}
+.cpd-points-cnt tbody tr:nth-child(odd):hover {
+    background-color: #f5f5f5;
+}
+.cpd-points-cnt table td {
+    border: 0px;
+    font-size: 13px;
+    line-height: 24px;
+    padding: 8px 15px!important;
+    font-weight: 500;
+    vertical-align: middle;
+    text-align: left;
+}
+.cpd-points-cnt table tr {
+    border-bottom: 1px solid #ddd;
+	cursor: pointer;
+}
+.cpd-points-cnt table thead tr th {
+    text-align: left;
+}
+.cpd-points-cnt tbody tr td {    border-bottom: 1px solid #ddd;}
+
+.cpd-points-cnt table th:first-child {
+    padding-left: 20px;
+}
+.cpd-points-cnt table td:first-child {
+    padding-left: 30px;
+}
+.cpd-points-cnt table th.cpd-act-date {
+    width: 130px;
+}
+a.custom-back {
+    display: inline-block;
+    padding: 8px 40px;
+    margin-top: 15px;
+    background-color: #fff;
+    margin-bottom: 12px;
+    border: 1px solid #dedede;
+    color: #a2a1a1;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: all ease-in-out .3s;
+    font-size: 14px;
+}}
+a.custom-back:hover {
+    text-decoration: none;
+    color: #000;
+    transition: all ease-in-out .3s;
+}
+.declined-color {
+    color: #c20000;
+}
+.approved-color {
+    color: #56b456;
+}
+.pending-color {
+    color: #fbbf4d;
+}
+.custom-scroll::-webkit-scrollbar {
+  width: 3px;
+}
+.custom-scroll {
+    height: 625px;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #9a9a9a; 
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}
+.submit-cpd-box {
+    background-color: #fff;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.submit-cpd-box h2 {
+    font-size: 16px;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+form.submit-cpd-form .form-control {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+form.submit-cpd-form .form-control:focus {
+    outline: none;
+}
+form.submit-cpd-form .datepicker.date.input-group .input-group-append {
+    height: 33px;
+}
+.submit-cpd-box form textarea {
+    width: 100%;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;    
+    font-size: 14px;
+    color: #707070;
+}
+form.submit-cpd-form .form-control.upload-file {
+    cursor: pointer;
+}
+.submit-cpd-box form textarea:focus {
+    outline: none;
+}
+.cpd-declare {
+    display: flex;
+    position: relative;
+    padding-bottom: 15px;
+    margin-top: 40px;
+}
+.cpd-declare input {
+    position: absolute;
+    height: 18px;
+    width: 18px;
+}
+.custom-checkbox label.custom-control-label {
+    line-height: 20px;
+}
+.submit-cpd-cnt form label {
+    font-size: 12px;
+    line-height: 21px;
+    color: #707070;
+    padding-left: 0px;
+}
+.cpd-error-message {
+    font-size: 13px;
+    color: #c20000;
+    font-weight: 500;
+    line-height: 18px;
+    padding-bottom: 10px;
+}.submit-cpd-cnt .customdropdownarrow:before {    display:none;}.dropzone-previews {    width: 100%;    display: inline-block;}.dz-message.needsclick {    font-size: 13px;    color: #474747;    cursor: pointer;    text-align: center;}.dropzone-previews .dz-preview.dz-image-preview {    width: fit-content;    float: left;    margin-right: 15px;    position: relative;    margin-top: 30px;}.dz-message.needsclick span {    border: 1px solid #ddd;    display: inline-block;    padding: 5px 10px;    margin-left: 5px;    border-radius: 5px;}.dz-image a.dz-remove {    position: absolute;    top: -15px;}.dz-image a.dz-remove img {    width: 15px;}
+.cpd-sub-btn {
+    margin-top: 10px;
+}
+.cpd-sub-btn button {
+    background-color: #56b456;
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 5px;
+    border: 1px solid #56b456;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all ease-in-out .3s;
+}
+.cpd-sub-btn button.cpd-save {
+    background-color: transparent;
+    color: #56b456;
+}
+.cpd-sub-btn button.cpd-subit {
+    float: right;
+}
+.cpd-sub-btn button:focus {
+    outline: none;
+}
+.cpd-sub-btn button.cpd-save:hover {
+    background-color: #56b456;
+    color: #fff;
+    transition: all ease-in-out .3s;
+}
+.cpd-sub-btn button.cpd-save a {
+    text-decoration: none;
+    color: #56b456;
+    transition: all ease-in-out .3s;
+}
+
+/*****Active CPD Table Code End*****/
+
+/*Performance  Chart Code Start*/
+@keyframes growProgressBar {
+  0%, 33% { --pgPercentage: 0; }
+  100% { --pgPercentage: var(--value); }
+}
+
+@property --pgPercentage {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+
+div[role="progressbar"] {
+    --size: 10rem;
+    --fg: #369;
+    --bg: #f6f6f6;
+    --pgPercentage: var(--value);
+    animation: growProgressBar 3s 1 forwards;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 11%;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(closest-side, white 80%, transparent 0 99.9%, white 0), conic-gradient(#998773 calc(var(--pgPercentage) * 1%), #f7f7f7 0);
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: calc(var(--size) / 5);
+    color: var(--fg);
+}
+
+div[role="progressbar"]::before {
+  counter-reset: percentage var(--value);
+  content: counter(percentage);
+  display:none;
+}
+/*Performance  Chart Code End */
+
+/*****Active CPD Search Code Start*****/
+
+.custom-search {
+    display: inline-block;
+    width: 100%;    
+    position: relative;
+}
+.custom-search input.form-control {
+    font-size: 12px;
+}
+.custom-search form.form-inline {
+    float: right;
+}
+.custom-search input.form-control {
+    padding-right: 30px;
+}
+.custom-search input.form-control:focus {
+    outline: none;
+}
+.custom-search button {
+    height: 30px;
+    border: none;
+    position: absolute;
+    right: 0;
+    background-color: transparent;
+    cursor: pointer;
+    opacity: 0.5;
+}
+.custom-search button:focus {
+    outline: none;
+}
+.show-entreis {
+    padding: 10px 0px;
+}
+.show-entreis h3 {
+    font-size: 12px;
+    font-weight: 600;
+}
+.show-entreis select {
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 50px;
+    height: 40px;
+}
+.show-entreis select:focus {
+    outline: none;
+}
+.show-entreis span {
+    float: right;
+    font-size: 12px;
+    font-weight: 600;
+    padding-top: 15px;
+}
+
+/*****Active CPD Search Code End*****/
+
+
+
+/*****Business Approval Page Code Start******/
+
+.business-approval {
+    padding: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: table;
+    width: 100%;
+    border: 1px solid #c2c2c2;
+    background-color: #fff;
+    border-radius: 5px;
+}
+.business-approval h2 {
+    font-size: 16px;
+    font-weight: 600;
+    padding-top: 0;
+}
+.busi-date {
+    width: 70%;
+    float: right;
+}
+.busi-date .form-control {
+    font-size: 12px;
+}
+.business-cnt {
+    margin-top: 30px;
+}
+form.business-form input.drag-file {
+    height: 100px;
+    border: 2px dashed #ddd;
+    cursor: pointer;
+}
+.drag-drop-image img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.status-yellow-box {
+    background-color: #ffee00;
+    border: 1px solid #9d9b9b;
+    padding: 15px 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    width: 210px;
+    cursor: pointer;
+}
+.status-yellow-box p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 20px;
+}
+.cpd-approval-status h3 {
+    font-size: 12px;
+    padding-bottom: 10px;
+    font-weight: 600;
+}
+.cpd-approval-status label {
+    font-size: 12px;
+    font-weight: 600;
+    position: relative;
+    top: -3px;
+}
+.cpd-approval-status input#rejected {
+    margin-left: 10px;
+}
+.cpd-approval-status input {
+    position: relative;
+    height: 0;
+}    
+.cpd-approval-status input#rejected[type=checkbox]:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    background-image: url(https://www.staging.audit-it.co.za/assets/images/checkbox-field.png);
+    top: -18px;
+}
+.cpd-approval-status input#approved[type=checkbox]:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    background-image: url(https://www.staging.audit-it.co.za/assets/images/checkbox-field.png);
+    top: -18px;
+}
+.cpd-approval-status input#approved[type=checkbox]:checked::before {
+	background-image: url(https://www.staging.audit-it.co.za/assets/images/approved-checkbox.png);
+}
+.cpd-approval-status input#rejected[type=checkbox]:checked::before {
+	background-image: url(https://www.staging.audit-it.co.za/assets/images/rejected-checkbox.png);
+}
+.cpd-approval-status .disable {
+    opacity: .3;
+    cursor: not-allowed;
+}
+.admin-comments {
+    margin-top: 30px;
+}
+.admin-comments p {
+    font-size: 13px;
+    padding-bottom: 15px;
+    font-weight: 600;
+}
+.admin-comments textarea.form-control {
+    background-color: #eee;
+    color: #000;
+}
+.admin-comments img {
+    width: 50px;
+    margin-top: 10px;
+    height: 50px;
+}
+form.business-form .cpd-declare label {
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 600;
+    padding-left: 30px;
+    color: #9d9d9d;
+}
+/*****Business Approval Page Code End******/
+
+/* Circular progress bar with image - Developed by Rani */
+
+.circular-progress{
+    float: left;
+}
+
+svg {
+  display: inline-flex;
+  vertical-align: bottom;
+  width: 150px;
+  height: 150px;
+}
+
+circle {
+  /*stroke: #f4f4f4;/*rgba(#fff, 0.25);*/
+  stroke-width: 10px;
+  stroke-dasharray: 0;
+  fill: none;
+}
+
+.meter {
+  stroke-width: 10px;
+  /*stroke: #48bade;/*#008eff;*/
+  fill: none;
+  transition: stroke-dashoffset 1s cubic-bezier(0.43, 0.41, 0.22, 0.91);
+  transform-origin: center center;
+  transform: rotate(-90deg) scaleX(-1);
+}
+
+text {
+  /*fill: black;*/
+  font-weight: 600;
+  font-size: 10px;
+}
+
+/* End */
+
+/*********Responsive Code Start**********/
+@media screen and (min-width: 1000px) and (max-width: 1300px) { 
+.performance-status { 
+    padding: 20px 15px;
+ }
+}
+@media only screen and (max-width: 992px) {
+    .premium-grid {    
+    margin-top: 20px;
+    }
+    .submit-cpd-box {
+    margin-top: 20px;
+   }
+    .business-approval h2 {   
+    text-align: center;
+  }
+    .busi-date {
+    width: 100%;
+    float: none;
+    margin-top: 10px;
+ }
+}
+
+@media only screen and (max-width: 768px) {
+    .perform-circle {
+    float: none;   
+    margin: 0 auto;
+}
+    .perform-btn {
+    float: none;
+    width: 100%;
+    padding-top: 20px;
+}
+    .premium-list img {
+    width: 50px;
+    height: 50px;
+}
+    .premium-list h5 {    
+    font-size: 12px;    
+}
+    .premium-list h3 {        
+    font-size: 12px;    
+}
+    .cpd-points-cnt table th i {    
+    display: none;
+  }
+    .performance-status h2 {
+    text-align: center;
+    font-size: 18px;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+    .premium-grid {
+    width: 100%;
+    display: inline-block;
+}
+    .premium-list {
+    width: 48%;    
+    margin-right: 2%;    
+    float: left;
+    margin-bottom: 10px;
+  }
+    .cpd-points-cnt h5 {    
+    text-align: center;
+}
+    .cpd-points-cnt h5 span a {
+    display: block;
+    float: none;        
+    margin-top: 10px;
+    text-align: center;
+  }
+    .submit-cpd-box h2 {    
+    text-align: center;
+  }
+    .cpd-sub-btn button {   
+    width: 100%;
+    margin-bottom: 10px;
+  }
+    .cpd-sub-btn button.cpd-subit {
+    float: none;
+    margin-bottom: 0;
+  }
+    .custom-search form.form-inline {
+    float: none;
+  }
+    .show-entreis h3 {    
+    text-align: center;
+}
+    .show-entreis span {
+    float: none;        
+    display: block;
+    text-align: center;
+  }
+}
+
+/*********Responsive Code End**********/

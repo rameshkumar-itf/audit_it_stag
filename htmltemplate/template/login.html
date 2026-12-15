@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <title>audit-IT</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-box">
+            <div class="logo-section text-center">
+                <img src="https://www.staging.audit-it.co.za/assets/images/authenticationlogo.png" alt="logo"
+                    class="login-logo" />
+
+            </div>
+            <h1>Already Registered</h1>
+            <p>If you are already registered, please enter your login details.</p>
+            <form>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input class="form-control" id="email" type="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input class="form-control" id="password" type="password" name="password">
+                </div>
+                <div class="forgot d-flex justify-content-between">
+                    <a href="#">PIRB Company Login</a>
+                    <a href="#">Forgot Password</a>
+                </div>
+                <input class="btn submit" type="submit" value="Submit" />
+                <div class="get__app">
+                    <label><b>Get the app for your Android phone on:</b></label>
+                    <a href="#">
+                        <img
+                        src="data:image/webp;base64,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">
+                    </a>
+                </div>
+        </div>
+        </form>
+    </div>
+    </div>
+</body>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: var(--Background, linear-gradient(180deg, rgba(255, 207, 164, 0.08) 0%, rgba(179, 229, 255, 0.63) 99.99%, #DAE9FF 100%)) fixed;
+        background-size: cover
+    }
+
+    .form-box img.login-logo {
+        height: 70px;
+        width: 70px;
+        object-fit: contain;
+        margin-bottom: 20px;
+    }
+
+    .form-box {
+        width: 40%;
+        margin: 0 auto;
+        padding: 30px;
+        background: #fff;
+        margin-top: 15vh;
+    }
+
+    .form-box label {
+        margin-bottom: 5px;
+    }
+
+    .form-box .form-group {
+        margin-bottom: 10px;
+    }
+
+    .form-box input.btn.submit {
+        width: 100%;
+        background-color: #000;
+        color: #fff;
+        margin: 20px 0;
+        padding: 10px;
+    }
+
+    .form-box p {
+        margin-bottom: 5px;
+        font-size: 15px;
+    }
+
+    .form-box h1 {
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .form-box form {
+        margin-top: 20px;
+    }
+
+    .form-box .form-group input {
+        outline: none;
+        box-shadow: none;
+        color: #00ADED;
+        background-color: #00000008;
+        border: 1px solid #00000021;
+    }
+
+    .form-box .form-group label {
+        color: #A9A9A9;
+    }
+
+    .form-box .forgot a {
+        color: #000;
+        font-size: 15px;
+        text-decoration: none;
+    }
+    .get__app{
+        display: grid;
+        justify-content: center;
+    }
+    .get__app a{
+        text-align: center;
+    }
+    
+</style>
+
+</html>

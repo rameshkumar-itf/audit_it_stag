@@ -1,0 +1,18 @@
+[{
+   "relation": ["delegate_permission/common.handle_all_urls"],
+   "target": {
+     "namespace": "android_app",
+     "package_name": "com.app.plumber",
+     "sha256_cert_fingerprints":
+     ["54:DB:73:DF:E3:8A:8A:EE:DB:76:91:1B:13:E5:C5:D1:14:3D:1B:36:73:3B:24:3F:00:08:D1:4C:D5:97:7F:F7"]
+   }
+ },
+{
+   "relation": ["delegate_permission/common.handle_all_urls"],
+   "target": {
+     "namespace": "android_app",
+     "package_name": "com.itflex.app.plumber",
+     "sha256_cert_fingerprints":
+     ["54:DB:73:DF:E3:8A:8A:EE:DB:76:91:1B:13:E5:C5:D1:14:3D:1B:36:73:3B:24:3F:00:08:D1:4C:D5:97:7F:F7"]
+   }
+}]

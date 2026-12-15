@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <title>audit-IT</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://staging.audit-it.co.za/htmltemplate/css/custom.css" rel="stylesheet"/>
+
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="audit-it">
+            <div class="sidebar">
+                <nav class="sidebar">
+                    <div class="header--content">
+                        <!-- Sidebar Header -->
+                        <div class="sidebar-header text-center">
+                            <!-- <img src="profile-image.jpg" alt="Profile Image" class="rounded-circle my-3" style="width: 82px;height: 82px;"> -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 82 82" fill="none">
+                                <circle cx="41" cy="41" r="41" fill="white"/>
+                              </svg>
+                              <div class="user-info">
+                            <h5 class="name">Jaques</h5>
+                            <p class="role">Van Der Westhuizen</p>
+                            <div class="user-details">
+                                <span class="text-start">Reg no.</span> <p class="text-end">7647/18</p>
+                            </div>
+                            <div class="user-details">
+                                <span class="text-start">Renewal</span> <p class="text-end">01/03/2023</p>
+                            </div>
+                        </div>
+                        </div>
+            
+                        <!-- Sidebar Menu -->
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="9" r="9" fill="white"/>
+                                  </svg> My COC</a>
+                            </li>
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="9" r="9" fill="white"/>
+                                  </svg> My CPD</a>
+                            </li>
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="9" r="9" fill="white"/>
+                                  </svg> My Audits</a>
+                            </li>
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="9" r="9" fill="white"/>
+                                  </svg> My Accounts</a>
+                            </li>
+                            <li>
+                                <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                    <circle cx="9" cy="9" r="9" fill="white"/>
+                                  </svg> Performance</a>
+                            </li>
+                        </ul>
+            
+                        <!-- Sidebar Buttons -->
+                        <div class="sidebar-buttons text-center mt-4">
+                            <button class="sidebar-btn">Switch to Company</button>
+                            <button class="sidebar-btn">Go to IOPSA Training</button>
+                            <button class="sidebar-btn">Go to PIRB Online</button>
+                        </div>
+            
+                        <!-- Edit and Logout -->
+                        <div class="sidebar-edit-logout mt-4">
+                            <ul class="edit-logout list-unstyled">
+                                <li>
+                            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34" fill="none">
+                                <circle cx="17" cy="17" r="17" fill="white"/>
+                              </svg> Edit Profile</a>
+                            </li>
+                            <li>
+                            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34" fill="none">
+                                <circle cx="17" cy="17" r="17" fill="white"/>
+                              </svg> Logout</a>
+                            </li>
+                            </ul>
+                        </div>
+            
+                        <!-- Sidebar Icons -->
+                        <div class="sidebar-icons text-center mt-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none">
+                                <circle cx="22" cy="22" r="22" fill="white"/>
+                              </svg>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none">
+                                <circle cx="22" cy="22" r="22" fill="white"/>
+                              </svg>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none">
+                                <circle cx="22" cy="22" r="22" fill="white"/>
+                              </svg>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none">
+                                <circle cx="22" cy="22" r="22" fill="white"/>
+                              </svg>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div class="content">
+                <div class="edit-profile">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="profile">
+                                    <div class="image">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 82 82" fill="none">
+                                        <circle cx="41" cy="41" r="41" fill="#00ADED"/>
+                                      </svg>
+                                    </div>
+                                    <div class="details">
+                                        <p class="name">Jaques</p>
+                                        <p class="role">Van Der Westhuizen</p>
+                                        <div class="date-section">
+                                            <div class="reg text-start">
+                                                <span>Reg no.</span>
+                                            </div>
+                                            <div class="reg-count text-right">
+                                                <span>7647/18</span>
+                                            </div>
+                                        </div>
+                                        <div class="date-section">
+                                            <div class="reg text-start">
+                                                <span>Renewal</span>
+                                            </div>
+                                            <div class="reg-count text-right">
+                                                <span>01/03/2023</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="specialize">
+                                    <p>Installations and Specialization</p>
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <ul>
+                                                <li>
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17" fill="none">
+                                                        <circle cx="8.5" cy="8.5" r="8.5" fill="#A9A9A9"/>
+                                                      </svg>
+                                                      <p>Below Ground Drainage </p>
+                                                </li>
+                                                <li>
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17" fill="none">
+                                                        <circle cx="8.5" cy="8.5" r="8.5" fill="#A9A9A9"/>
+                                                      </svg>
+                                                      <p>Below Ground Drainage </p>
+                                                </li>
+                                                <li>
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17" fill="none">
+                                                        <circle cx="8.5" cy="8.5" r="8.5" fill="#A9A9A9"/>
+                                                      </svg>
+                                                      <p>Above Ground Drainage </p>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <ul>
+                                                <li>
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17" fill="none">
+                                                        <circle cx="8.5" cy="8.5" r="8.5" fill="#A9A9A9"/>
+                                                      </svg>
+                                                      <p>Below Ground Drainage </p>
+                                                </li>
+                                                <li>
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17" fill="none">
+                                                        <circle cx="8.5" cy="8.5" r="8.5" fill="#A9A9A9"/>
+                                                      </svg>
+                                                      <p>Below Ground Drainage </p>
+                                                </li>
+                                                <li>
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17" fill="none">
+                                                        <circle cx="8.5" cy="8.5" r="8.5" fill="#A9A9A9"/>
+                                                      </svg>
+                                                      <p>Above Ground Drainage </p>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="current-emp">
+                                    <p>Current Employer:</p>
+                                    <h5>Articulate-IT</h5>
+                                </div>
+                            </div>
+                            <h3 class="heading p-3">ADDRESS DETAILS</h3>
+                            <div class="card">
+                                <h6 class="heading">Physical Address</h6>
+                                <div class="row address">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Address</label>
+                                            <input type="input" placeholder="164 Rumite Rd"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Province</label>
+                                            <input type="input" placeholder="Gauteng"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>City</label>
+                                            <input type="input" placeholder="Centurion"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Suburb</label>
+                                            <input type="input" placeholder="Wierdapark"/>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h6 class="heading mt-3">Postal Address</h6>
+                                <div class="row address">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Address</label>
+                                            <input type="input" placeholder="164 Rumite Rd"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Province</label>
+                                            <input type="input" placeholder="Gauteng"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>City</label>
+                                            <input type="input" placeholder="Centurion"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Suburb</label>
+                                            <input type="input" placeholder="Wierdapark"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Postal Code</label>
+                                            <input type="input" placeholder="0158"/>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="heading pt-3">BILLING DETAILS</h3>
+                            <div class="card">
+                                <div class="row address">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Billing Name</label>
+                                            <input type="input" placeholder="24/7 Plumbers"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Company VAT no.</label>
+                                            <input type="input" placeholder="95862341"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Billing Email</label>
+                                            <input type="input" placeholder="info@komeute.com"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Company Reg no.</label>
+                                            <input type="input" placeholder="0101/58"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Billing Contact</label>
+                                            <input type="input" placeholder="+27 79 615 6307"/>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h6 class="heading mt-3">BILLING DETAILS</h6>
+                                <div class="row address">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Address</label>
+                                            <input type="input" placeholder="164 Rumite Rd"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Province</label>
+                                            <input type="input" placeholder="Gauteng"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>City</label>
+                                            <input type="input" placeholder="Centurion"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Suburb</label>
+                                            <input type="input" placeholder="Wierdapark"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Postal Code</label>
+                                            <input type="input" placeholder="0158"/>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="heading pt-3">BILLING DETAILS</h3>
+                            <div class="card">
+                                <div class="row labels">
+                                    <div class="col-md-4">
+                                        <p>Employment Status</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <p>Company </p>
+                                    </div>
+                                    <div class="col-md-4">
+                                    </div>
+                                </div>
+                                <div class="row result">
+                                    <div class="col-md-4">
+                                        <p>Employed</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <p>24/7 Plumber</p>
+                                    </div>
+                                    <div class="col-md-4 p-0">
+                                        <button class="request">
+                                            Request Change
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="heading pt-3">Qualification Details</h3>
+                            <div class="card">
+                                <div class="performance">
+                                    <table class="table">
+                                        <thead>
+                                            <tr class="row m-0">
+                                                <th class="col-md-3"><span>Certificate no.</span><span>Obtainment Date</span></th>
+                                                <th class="col-md-7"><span>Qualification Type</span><span>Qualification Route</span></th>
+                                                <th class="col-md-2"><span>Info</span></th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="row m-0">
+                                                <td class="col-md-3"><span class="certificateno">433946</span><span class="date">433946</span></td>
+                                                <td class="col-md-7"><span class="qc-type">Dip</span><span class="qc-route">Tshwane University of Technology </span></td>
+                                                <td class="col-md-2"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="19" viewBox="0 0 13 19" fill="none">
+                                                    <path d="M2 2L11 9.5L2 17" stroke="#00ADED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                                  </svg></td>
+                                            </tr>
+                                            <tr class="row m-0">
+                                                <td class="col-md-3"><span class="certificateno">433946</span><span class="date">433946</span></td>
+                                                <td class="col-md-7"><span class="qc-type">B.A.</span><span class="qc-route">University of Pretoria </span></td>
+                                                <td class="col-md-2"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="19" viewBox="0 0 13 19" fill="none">
+                                                    <path d="M2 2L11 9.5L2 17" stroke="#00ADED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                                  </svg></td>
+                                            </tr>
+                                            <tr class="row m-0">
+                                                <td class="col-md-3"><span class="certificateno">433946</span><span class="date">433946</span></td>
+                                                <td class="col-md-7"><span class="qc-type">M.A.</span><span class="qc-route">IOPSA Training</span></td>
+                                                <td class="col-md-2"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="19" viewBox="0 0 13 19" fill="none">
+                                                    <path d="M2 2L11 9.5L2 17" stroke="#00ADED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                                  </svg></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-5 pirb">
+                            <h1 class="heading">PIRB REGISTRATION DETAILS</h1>
+                            <div class="card">
+                                <div class="details mt-3">
+                                    <div class="row">
+                                        <div class="col-md-4">
+                                            <label>Registration no.</label>
+                                            <p>7647/18</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label>First Registration Date</label>
+                                            <p>21-10-2021</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label>Renewal Date</label>
+                                            <p>21-10-2021</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label>Status</label>
+                                            <p class="status">Active</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label>PIRB Designation</label>
+                                            <p>Licensed Plumber</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label>Year of Qualification</label>
+                                            <p>2018</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="apply text-end">
+                                    <button class="apply">Apply for  New Specialization / Designation</button>
+                                </div>
+                            </div>
+                            <h1 class="heading pt-3">REGISTRATION CARD</h1>
+                            <div class="card">
+                                <div class="registartion_card">
+                                    <h6 class="heading">Digital Card</h6>
+                                    <div class="id-card text-center">
+                                        <img src="https://staging.audit-it.co.za/htmltemplate/images/prib-front.png" alt="prib-front"/>
+                                        <img src="https://staging.audit-it.co.za/htmltemplate/images/prib-back.png" alt="prib-back"/>
+                                    </div>
+                                    <h6 class="heading">Physical Card</h6>
+                                    <div class="row mb-3">
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label>Would you like a Printed Card?</label>
+                                                <select name="" id="">
+                                                    <option value="">Yes</option>
+                                                    <option value="">No</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label>How do you prefer the card to be delivered?</label>
+                                                <select name="" id="">
+                                                    <option value="">By Courier</option>
+                                                    <option value=""></option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex justify-content-end">
+                                        <button class="btn">Update</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <h1 class="heading pt-3">PERSONAL DETAILS</h1>
+                            <div class="card">
+                                <div class="personal-details">
+                                    <div class="row labels m-0">
+                                        <div class="col-md-1 title p-0">
+                                            <p>Title</p>
+                                            <p class="result">Mr.</p>
+                                        </div>
+                                        <div class="col-md-3">
+                                            <p>Name</p>
+                                            <p class="result">Jacques</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <p>Surname</p>
+                                            <p class="result">Van Der Westhuizen</p>
+                                        </div>
+                                        <div class="col-md-2">
+                                            <p>Gender</p>
+                                            <p class="result">Male</p>
+                                        </div>
+                                        <div class="col-md-2 p-0">
+                                            <p>Racial Status</p>
+                                            <p class="result">White</p>
+                                        </div>
+                                    </div>
+                                    <div class="row labels m-0">
+                                        <div class="col-md-4 p-0">
+                                            <p>Date of Birth</p>
+                                            <p class="result">26-10-2021</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <p>ID Number</p>
+                                            <p class="result">9606045558887</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <p>Disability</p>
+                                            <p class="result">None</p>
+                                        </div>
+                                    </div>
+                                    <div class="row labels m-0">
+                                        <div class="col-md-4 p-0">
+                                            <p>Home Language</p>
+                                            <p class="result">English</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <p>South African Citizen</p>
+                                            <p class="result">Yes</p>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <p>Citizen Residential Status</p>
+                                            <p class="result">Other</p>
+                                        </div>
+                                    </div>
+                                    <div class="apply text-end">
+                                        <button class="apply">Request Change</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="heading pt-3">CONTACT DETAILS</h3>
+                            <div class="card">
+                                <h6 class="heading">Primary Contact Details</h6>
+                                <div class="row address">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Mobile Phone</label>
+                                            <input type="input" placeholder="+27 79 615 6307"/>
+                                        </div>                                        
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Email Address</label>
+                                            <p class="result">info@komuete.com</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-12 text-end">
+                                        <div class="apply text-end">
+                                            <button class="apply">Request Change</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h6 class="heading mt-3">Alternative Contact Details</h6>
+                                <div class="row address">
+                                    <div class="col-md-5">
+                                        <div class="form-group">
+                                            <label>Home Phone</label>
+                                            <input type="input" placeholder="+27 79 615 6307"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Work Phone</label>
+                                            <input type="input" placeholder="+27 79 615 6307"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-5">                                        
+                                        <div class="form-group">
+                                            <label>Email Address</label>
+                                            <input type="input" placeholder="info@komuete.com"/>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Secondary Mobile Phone</label>
+                                            <input type="input" placeholder="+27 79 615 6307"/>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-2 p-0">
+                                        <button class="update">Update</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

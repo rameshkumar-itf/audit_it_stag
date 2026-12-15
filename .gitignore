@@ -1,0 +1,53 @@
+# =====================================================================
+# Audit-IT - git ignore rules
+# Goal: git tracks only the source code (application, system, assets
+# code, htmltemplate). Uploads, generated files, dumps, logs and
+# the dated backup copies made before each edit stay on disk only.
+# =====================================================================
+
+# ---- Backup copies made before edits (all naming styles in use) ----
+*.bak
+*.bak.*
+*bkp*
+*backup*
+*_bk_*
+*before_revert*
+*.orig
+*~
+# dated copies, e.g. Index07-12-2026.php, CC_Controller_02_08_2022.php,
+# custom_06_11_2026_gd.css
+*[0-9][0-9]-[0-9][0-9]-20[0-9][0-9]*
+*[0-9][0-9]_[0-9][0-9]_20[0-9][0-9]*
+*[0-9][0-9]-[0-9][0-9]-[0-9][0-9][0-9][0-9]-*
+# zipped copies of folders, e.g. application/controllers.zip
+*.zip
+
+# ---- User uploads and generated files (differ per server) ----
+/assets/uploads/
+/assets/inv_pdf/
+/assets/qrcode/
+/assets/coc_qr/
+/assets/coc_reports/
+/assets/psan_photos/
+/assets/psan_reports/
+
+# ---- Composer packages (restore with: composer install) ----
+/vendor/
+
+# ---- Logs, temp, web stats ----
+/application/logs/*
+!/application/logs/index.html
+/temp/
+/stats/
+
+# ---- Database dumps (keep the small change scripts in DB/) ----
+/DB/*staging*.sql
+/DB/backup_*/
+
+# ---- Local tools / OS / editor files ----
+/.claude/settings.local.json
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

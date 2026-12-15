@@ -1,0 +1,22 @@
+# PWA: serve the Web App Manifest with the correct MIME type
+AddType application/manifest+json .webmanifest
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^(.*)$ index.php?/$1 [L]
+
+
+#RewriteEngine On
+	#Redirect non-www to www
+#RewriteCond %{HTTP_HOST} !^www\.
+#RewriteRule ^(.*)$ http://www.%{HTTP_HOST}/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} ^staging.audit-it.co.za/login
+RewriteRule (.*) https://www.staging.audit-it.co.za/$1 [R=301,L]
+
+# Allow access to .well-known directory
+RewriteCond %{REQUEST_URI} ^/.well-known/assetlinks.json$ [NC]
+RewriteRule .* - [L]
